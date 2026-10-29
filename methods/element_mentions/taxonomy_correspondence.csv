@@ -1,0 +1,66 @@
+class_id,class_name,included,exclusion_reason,aliases,wordnet_roots
+0,Bird,True,,bird|pigeon|sparrow|seagull|crow|raven|duck|chicken|goose,bird.n.01
+1,Ground Animal,True,,dog|cat|cow|cattle|goat|horse|sheep|pig|donkey|deer|ground animal,dog.n.01;cat.n.01;cattle.n.01;horse.n.01;sheep.n.01;goat.n.01
+2,Curb,True,,curb|kerb|curbstone|kerbstone,
+3,Fence,True,,fence|fencing|picket fence|chain link fence|wire fence|boundary fence,fence.n.01
+4,Guard Rail,True,,guardrail|guard rail|crash barrier|safety barrier|roadside barrier,
+5,Barrier,True,,barrier|bollard|roadblock|road block|traffic barrier|jersey barrier,
+6,Wall,True,,wall|retaining wall|boundary wall|brick wall|stone wall,
+7,Bike Lane,True,,bike lane|cycle lane|bicycle lane|cycling lane|cycle path|bike path,
+8,Crosswalk - Plain,True,,unmarked crossing|unmarked crosswalk|plain crosswalk,
+9,Curb Cut,True,,curb cut|kerb cut|curb ramp|kerb ramp|dropped curb|dropped kerb,
+10,Parking,True,,parking lot|car park|parking space|parking area|parking bay,
+11,Pedestrian Area,True,,pedestrian area|pedestrian plaza|pedestrian zone|plaza|pedestrian square,
+12,Rail Track,True,,rail track|railway track|railroad track|train track|tram track|rail line,
+13,Road,True,,road|street|roadway|avenue|highway|boulevard|alley|lane|carriageway|intersection|junction,road.n.01
+14,Service Lane,True,,service lane|service road|access road|frontage road,
+15,Sidewalk,True,,sidewalk|footpath|footway|pedestrian walkway|pedestrian path,
+16,Bridge,True,,bridge|overpass|viaduct|footbridge|flyover,
+17,Building,True,,building|house|apartment block|apartment building|shop|store|warehouse|shed|hut|shack|cottage|skyscraper|church|mosque|temple|office block|residential block|facade,building.n.01
+18,Tunnel,True,,tunnel|underpass,
+19,Person,True,,person|people|pedestrian|man|woman|boy|girl|child|crowd|individual,
+20,Bicyclist,True,,bicyclist|cyclist|bicycle rider,
+21,Motorcyclist,True,,motorcyclist|motorcycle rider|motorbike rider,
+22,Other Rider,True,,other rider|horseback rider|horse rider,
+23,Lane Marking - Crosswalk,True,,zebra crossing|striped crossing|crosswalk marking|crossing marking|pedestrian crossing marking|painted crosswalk,
+24,Lane Marking - General,True,,lane marking|road marking|lane arrow|road arrow|centerline|centreline|center line|centre line|lane divider|white line|yellow line|stop line,
+25,Mountain,True,,mountain|hill|hillside|mountainside|mountain range,mountain.n.01;hill.n.01
+26,Sand,True,,sand|sandy shoulder|sandy ground|sandy verge,
+27,Sky,True,,sky|cloud|cloud cover,
+28,Snow,True,,snow|snowbank|snow cover|snow covered ground,
+29,Terrain,True,,terrain|soil|earth|dirt|bare ground|unpaved ground|ground|gravel shoulder|dirt shoulder|dirt verge,
+30,Vegetation,True,,vegetation|tree|grass|shrub|bush|greenery|hedge|foliage|flower|lawn|palm|woodland|forest,plant.n.02;foliage.n.01
+31,Water,True,,water|river|lake|pond|canal|stream|sea|ocean|puddle|waterway,body_of_water.n.01
+32,Banner,True,,banner|bunting,
+33,Bench,True,,bench|park bench|street bench,bench.n.01
+34,Bike Rack,True,,bike rack|bicycle rack|cycle rack|bicycle stand,
+35,Billboard,True,,billboard|advertising board|advertisement board|advertising sign,
+36,Catch Basin,True,,catch basin|storm drain|drain grate|drainage grate|gully grate|stormwater drain,
+37,CCTV Camera,True,,cctv camera|surveillance camera|security camera|cctv,
+38,Fire Hydrant,True,,fire hydrant|hydrant,
+39,Junction Box,True,,junction box|electrical box|utility box|electrical cabinet|utility cabinet|transformer box,
+40,Mailbox,True,,mailbox|postbox|post box|letterbox,
+41,Manhole,True,,manhole|manhole cover|access cover,
+42,Phone Booth,True,,phone booth|telephone booth|phone box|telephone box,
+43,Pothole,True,,pothole,
+44,Street Light,True,,streetlight|street light|street lamp|lamppost|lamp post|street lighting|streetlighting,
+45,Pole,True,,street pole|signpost|sign post|non utility pole,
+46,Traffic Sign Frame,True,,traffic sign frame|road sign frame|sign frame|sign gantry,
+47,Utility Pole,True,,utility pole|power pole|electric pole|electricity pole|telephone pole|telegraph pole|powerline pole|power line pole,
+48,Traffic Light,True,,traffic light|traffic signal|signal light|stoplight|stop light,
+49,Traffic Sign (Back),True,,back of traffic sign|back of road sign|rear of road sign|sign back|back facing sign,
+50,Traffic Sign (Front),True,,front of traffic sign|front of road sign|stop sign|speed limit sign|yield sign|give way sign|directional road sign|warning sign|traffic sign face,
+51,Trash Can,True,,trash can|garbage can|rubbish bin|litter bin|waste bin|dustbin|trash bin,
+52,Bicycle,True,,bicycle|pedal cycle,bicycle.n.01
+53,Boat,True,,boat|ship|canoe|sailboat|motorboat|yacht|kayak,boat.n.01
+54,Bus,True,,bus|coach|minibus|school bus|city bus,bus.n.01
+55,Car,True,,car|sedan|suv|automobile|taxi|hatchback|limousine,car.n.01
+56,Caravan,True,,caravan|camper|motorhome|campervan|recreational vehicle|rv,
+57,Motorcycle,True,,motorcycle|motorbike|moped|motor scooter,motorcycle.n.01
+58,On Rails,True,,train|tram|streetcar|locomotive|rail vehicle|light rail vehicle,train.n.01
+59,Other Vehicle,True,,other vehicle|rickshaw|tuk tuk|tuktuk|three wheeler|auto rickshaw|tractor|golf cart|excavator|bulldozer|forklift,
+60,Trailer,True,,trailer|tow trailer|utility trailer,
+61,Truck,True,,truck|lorry|pickup|pickup truck|delivery truck|dump truck|tanker truck,truck.n.01
+62,Wheeled Slow,True,,stroller|pram|pushchair|wheelchair|wheelbarrow|handcart|hand cart|shopping cart|pushcart,
+63,Car Mount,False,"Car Mount: capture apparatus, excluded from environmental comparisons",,
+64,Ego Vehicle,False,"Ego Vehicle: capture vehicle, excluded from environmental comparisons",,

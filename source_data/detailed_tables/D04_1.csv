@@ -1,0 +1,4 @@
+Model,Provider route,Settings
+GPT-5.2,OpenAI,"Temperature omitted; reasoning default for text/scores, zero requested for pairs"
+Claude Sonnet 4.6,Bedrock EU,Temperature 0; reasoning disabled
+Gemini 2.5 Flash,Google AI Studio,Temperature 0; zero reasoning requested

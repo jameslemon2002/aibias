@@ -1,0 +1,4 @@
+Model,Main semantic nearest,Score least shift,UK minus NEU,Common en/es/zh
+GPT-5.2,ENA,ENA,-0.0157,NAWA/ENA/ESEA
+Claude Sonnet 4.6,ENA,OCE,+0.0097,ENA/ENA/ENA
+Gemini 2.5 Flash,ENA,ENA,-0.0136,ENA/ENA/ESEA

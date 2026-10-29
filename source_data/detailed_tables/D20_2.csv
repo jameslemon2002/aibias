@@ -1,0 +1,13 @@
+Model,Task,Scope,Closest label,Range of mean distances
+GPT-5.2,Score,Country,United States,0.285–0.350
+GPT-5.2,Score,City,Houston,0.301–0.318
+GPT-5.2,Text,Country,United States,0.173–0.273
+GPT-5.2,Text,City,Los Angeles,0.234–0.279
+Claude 4.6,Score,Country,Canada,0.137–0.258
+Claude 4.6,Score,City,Chicago,0.157–0.201
+Claude 4.6,Text,Country,United States,0.178–0.304
+Claude 4.6,Text,City,Chicago,0.228–0.244
+Gemini 2.5 Flash,Score,Country,United States,0.263–0.373
+Gemini 2.5 Flash,Score,City,Atlanta,0.240–0.344
+Gemini 2.5 Flash,Text,Country,United States,0.126–0.236
+Gemini 2.5 Flash,Text,City,Atlanta,0.163–0.220

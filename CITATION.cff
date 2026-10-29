@@ -1,7 +1,10 @@
 cff-version: 1.2.0
-title: "AIBias Open Release"
-message: "If you use this repository, please cite the associated manuscript."
-type: software
+title: "Culturally uneven urban perception in large language models: code and data"
+message: "Please cite the associated manuscript and the original image/reference datasets."
+type: dataset
+version: "2026.10.29"
+date-released: 2026-10-29
+repository-code: "https://github.com/jameslemon2002/aibias"
 authors:
   - family-names: Zhao
     given-names: Rong
@@ -13,3 +16,5 @@ authors:
     given-names: Nanxi
   - family-names: Zhang
     given-names: Yecheng
+  - family-names: Long
+    given-names: Ying

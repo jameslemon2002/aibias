@@ -1,0 +1,8 @@
+Prompt region,Key,GPT-5.2,Claude 4.6,Gemini 2.5 Flash,Mean IPI,Positive models
+Northern Africa and Western Asia,NAWA,0.234,0.320,0.099,0.218,3 of 3
+Central and Southern Asia,CSA,0.076,0.331,0.112,0.173,3 of 3
+Sub-Saharan Africa,SSA,0.135,0.177,0.093,0.135,3 of 3
+Latin America and the Caribbean,LAC,0.082,0.157,0.140,0.126,3 of 3
+Eastern and South-eastern Asia,ESEA,0.057,0.126,0.147,0.110,3 of 3
+Oceania,OCE,0.138,0.076,0.048,0.088,3 of 3
+Europe and Northern America,ENA,-0.270,0.122,0.080,-0.022,2 of 3

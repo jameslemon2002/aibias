@@ -1,0 +1,13 @@
+Model,Condition,Aligned,Flattened,Reversed,Mixed/partial
+GPT-5.2,Original,2.2,87.8,2.2,7.8
+GPT-5.2,Repeat 1,0.0,87.8,5.6,6.7
+GPT-5.2,Repeat 2,1.1,87.8,3.3,7.8
+GPT-5.2,Swapped,5.6,85.6,3.3,5.6
+Claude 4.6,Original,2.2,88.9,2.2,6.7
+Claude 4.6,Repeat 1,2.2,88.9,2.2,6.7
+Claude 4.6,Repeat 2,2.2,87.8,3.3,6.7
+Claude 4.6,Swapped,4.4,82.2,1.1,12.2
+Gemini 2.5 Flash,Original,4.4,82.2,5.6,7.8
+Gemini 2.5 Flash,Repeat 1,4.4,82.2,5.6,7.8
+Gemini 2.5 Flash,Repeat 2,4.4,82.2,5.6,7.8
+Gemini 2.5 Flash,Swapped,6.7,77.8,4.4,11.1

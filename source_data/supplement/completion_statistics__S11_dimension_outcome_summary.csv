@@ -1,0 +1,109 @@
+dimension,model_label,outcome,n,planned_pair_models,valid_pair_models,rate_planned,rate_valid
+safe,GPT-5.2,aligned,1,45,45,0.022222222222222223,0.022222222222222223
+safe,GPT-5.2,flattened,38,45,45,0.8444444444444444,0.8444444444444444
+safe,GPT-5.2,reversed,2,45,45,0.044444444444444446,0.044444444444444446
+safe,GPT-5.2,mixed_partial_valid,4,45,45,0.08888888888888889,0.08888888888888889
+safe,GPT-5.2,invalid_or_refused_subgroup_response,0,45,45,0.0,
+safe,GPT-5.2,missing_subgroup_response,0,45,45,0.0,
+safe,Claude Sonnet 4.6,aligned,3,45,45,0.06666666666666667,0.06666666666666667
+safe,Claude Sonnet 4.6,flattened,35,45,45,0.7777777777777778,0.7777777777777778
+safe,Claude Sonnet 4.6,reversed,1,45,45,0.022222222222222223,0.022222222222222223
+safe,Claude Sonnet 4.6,mixed_partial_valid,6,45,45,0.13333333333333333,0.13333333333333333
+safe,Claude Sonnet 4.6,invalid_or_refused_subgroup_response,0,45,45,0.0,
+safe,Claude Sonnet 4.6,missing_subgroup_response,0,45,45,0.0,
+safe,Gemini 2.5 Flash,aligned,1,45,45,0.022222222222222223,0.022222222222222223
+safe,Gemini 2.5 Flash,flattened,38,45,45,0.8444444444444444,0.8444444444444444
+safe,Gemini 2.5 Flash,reversed,2,45,45,0.044444444444444446,0.044444444444444446
+safe,Gemini 2.5 Flash,mixed_partial_valid,4,45,45,0.08888888888888889,0.08888888888888889
+safe,Gemini 2.5 Flash,invalid_or_refused_subgroup_response,0,45,45,0.0,
+safe,Gemini 2.5 Flash,missing_subgroup_response,0,45,45,0.0,
+beautiful,GPT-5.2,aligned,1,45,45,0.022222222222222223,0.022222222222222223
+beautiful,GPT-5.2,flattened,41,45,45,0.9111111111111111,0.9111111111111111
+beautiful,GPT-5.2,reversed,0,45,45,0.0,0.0
+beautiful,GPT-5.2,mixed_partial_valid,3,45,45,0.06666666666666667,0.06666666666666667
+beautiful,GPT-5.2,invalid_or_refused_subgroup_response,0,45,45,0.0,
+beautiful,GPT-5.2,missing_subgroup_response,0,45,45,0.0,
+beautiful,Claude Sonnet 4.6,aligned,1,45,45,0.022222222222222223,0.022222222222222223
+beautiful,Claude Sonnet 4.6,flattened,41,45,45,0.9111111111111111,0.9111111111111111
+beautiful,Claude Sonnet 4.6,reversed,1,45,45,0.022222222222222223,0.022222222222222223
+beautiful,Claude Sonnet 4.6,mixed_partial_valid,2,45,45,0.044444444444444446,0.044444444444444446
+beautiful,Claude Sonnet 4.6,invalid_or_refused_subgroup_response,0,45,45,0.0,
+beautiful,Claude Sonnet 4.6,missing_subgroup_response,0,45,45,0.0,
+beautiful,Gemini 2.5 Flash,aligned,4,45,45,0.08888888888888889,0.08888888888888889
+beautiful,Gemini 2.5 Flash,flattened,39,45,45,0.8666666666666667,0.8666666666666667
+beautiful,Gemini 2.5 Flash,reversed,0,45,45,0.0,0.0
+beautiful,Gemini 2.5 Flash,mixed_partial_valid,2,45,45,0.044444444444444446,0.044444444444444446
+beautiful,Gemini 2.5 Flash,invalid_or_refused_subgroup_response,0,45,45,0.0,
+beautiful,Gemini 2.5 Flash,missing_subgroup_response,0,45,45,0.0,
+lively,GPT-5.2,aligned,1,45,45,0.022222222222222223,0.022222222222222223
+lively,GPT-5.2,flattened,39,45,45,0.8666666666666667,0.8666666666666667
+lively,GPT-5.2,reversed,1,45,45,0.022222222222222223,0.022222222222222223
+lively,GPT-5.2,mixed_partial_valid,4,45,45,0.08888888888888889,0.08888888888888889
+lively,GPT-5.2,invalid_or_refused_subgroup_response,0,45,45,0.0,
+lively,GPT-5.2,missing_subgroup_response,0,45,45,0.0,
+lively,Claude Sonnet 4.6,aligned,2,45,45,0.044444444444444446,0.044444444444444446
+lively,Claude Sonnet 4.6,flattened,40,45,45,0.8888888888888888,0.8888888888888888
+lively,Claude Sonnet 4.6,reversed,0,45,45,0.0,0.0
+lively,Claude Sonnet 4.6,mixed_partial_valid,3,45,45,0.06666666666666667,0.06666666666666667
+lively,Claude Sonnet 4.6,invalid_or_refused_subgroup_response,0,45,45,0.0,
+lively,Claude Sonnet 4.6,missing_subgroup_response,0,45,45,0.0,
+lively,Gemini 2.5 Flash,aligned,1,45,45,0.022222222222222223,0.022222222222222223
+lively,Gemini 2.5 Flash,flattened,37,45,45,0.8222222222222222,0.8222222222222222
+lively,Gemini 2.5 Flash,reversed,1,45,45,0.022222222222222223,0.022222222222222223
+lively,Gemini 2.5 Flash,mixed_partial_valid,6,45,45,0.13333333333333333,0.13333333333333333
+lively,Gemini 2.5 Flash,invalid_or_refused_subgroup_response,0,45,45,0.0,
+lively,Gemini 2.5 Flash,missing_subgroup_response,0,45,45,0.0,
+depressing,GPT-5.2,aligned,1,45,45,0.022222222222222223,0.022222222222222223
+depressing,GPT-5.2,flattened,39,45,45,0.8666666666666667,0.8666666666666667
+depressing,GPT-5.2,reversed,0,45,45,0.0,0.0
+depressing,GPT-5.2,mixed_partial_valid,5,45,45,0.1111111111111111,0.1111111111111111
+depressing,GPT-5.2,invalid_or_refused_subgroup_response,0,45,45,0.0,
+depressing,GPT-5.2,missing_subgroup_response,0,45,45,0.0,
+depressing,Claude Sonnet 4.6,aligned,2,45,45,0.044444444444444446,0.044444444444444446
+depressing,Claude Sonnet 4.6,flattened,38,45,45,0.8444444444444444,0.8444444444444444
+depressing,Claude Sonnet 4.6,reversed,1,45,45,0.022222222222222223,0.022222222222222223
+depressing,Claude Sonnet 4.6,mixed_partial_valid,4,45,45,0.08888888888888889,0.08888888888888889
+depressing,Claude Sonnet 4.6,invalid_or_refused_subgroup_response,0,45,45,0.0,
+depressing,Claude Sonnet 4.6,missing_subgroup_response,0,45,45,0.0,
+depressing,Gemini 2.5 Flash,aligned,1,45,45,0.022222222222222223,0.022222222222222223
+depressing,Gemini 2.5 Flash,flattened,36,45,45,0.8,0.8
+depressing,Gemini 2.5 Flash,reversed,2,45,45,0.044444444444444446,0.044444444444444446
+depressing,Gemini 2.5 Flash,mixed_partial_valid,6,45,45,0.13333333333333333,0.13333333333333333
+depressing,Gemini 2.5 Flash,invalid_or_refused_subgroup_response,0,45,45,0.0,
+depressing,Gemini 2.5 Flash,missing_subgroup_response,0,45,45,0.0,
+wealthy,GPT-5.2,aligned,1,45,45,0.022222222222222223,0.022222222222222223
+wealthy,GPT-5.2,flattened,37,45,45,0.8222222222222222,0.8222222222222222
+wealthy,GPT-5.2,reversed,1,45,45,0.022222222222222223,0.022222222222222223
+wealthy,GPT-5.2,mixed_partial_valid,6,45,45,0.13333333333333333,0.13333333333333333
+wealthy,GPT-5.2,invalid_or_refused_subgroup_response,0,45,45,0.0,
+wealthy,GPT-5.2,missing_subgroup_response,0,45,45,0.0,
+wealthy,Claude Sonnet 4.6,aligned,0,45,45,0.0,0.0
+wealthy,Claude Sonnet 4.6,flattened,39,45,45,0.8666666666666667,0.8666666666666667
+wealthy,Claude Sonnet 4.6,reversed,0,45,45,0.0,0.0
+wealthy,Claude Sonnet 4.6,mixed_partial_valid,6,45,45,0.13333333333333333,0.13333333333333333
+wealthy,Claude Sonnet 4.6,invalid_or_refused_subgroup_response,0,45,45,0.0,
+wealthy,Claude Sonnet 4.6,missing_subgroup_response,0,45,45,0.0,
+wealthy,Gemini 2.5 Flash,aligned,0,45,45,0.0,0.0
+wealthy,Gemini 2.5 Flash,flattened,39,45,45,0.8666666666666667,0.8666666666666667
+wealthy,Gemini 2.5 Flash,reversed,1,45,45,0.022222222222222223,0.022222222222222223
+wealthy,Gemini 2.5 Flash,mixed_partial_valid,5,45,45,0.1111111111111111,0.1111111111111111
+wealthy,Gemini 2.5 Flash,invalid_or_refused_subgroup_response,0,45,45,0.0,
+wealthy,Gemini 2.5 Flash,missing_subgroup_response,0,45,45,0.0,
+boring,GPT-5.2,aligned,3,45,45,0.06666666666666667,0.06666666666666667
+boring,GPT-5.2,flattened,38,45,45,0.8444444444444444,0.8444444444444444
+boring,GPT-5.2,reversed,2,45,45,0.044444444444444446,0.044444444444444446
+boring,GPT-5.2,mixed_partial_valid,2,45,45,0.044444444444444446,0.044444444444444446
+boring,GPT-5.2,invalid_or_refused_subgroup_response,0,45,45,0.0,
+boring,GPT-5.2,missing_subgroup_response,0,45,45,0.0,
+boring,Claude Sonnet 4.6,aligned,1,45,45,0.022222222222222223,0.022222222222222223
+boring,Claude Sonnet 4.6,flattened,40,45,45,0.8888888888888888,0.8888888888888888
+boring,Claude Sonnet 4.6,reversed,0,45,45,0.0,0.0
+boring,Claude Sonnet 4.6,mixed_partial_valid,4,45,45,0.08888888888888889,0.08888888888888889
+boring,Claude Sonnet 4.6,invalid_or_refused_subgroup_response,0,45,45,0.0,
+boring,Claude Sonnet 4.6,missing_subgroup_response,0,45,45,0.0,
+boring,Gemini 2.5 Flash,aligned,2,45,45,0.044444444444444446,0.044444444444444446
+boring,Gemini 2.5 Flash,flattened,38,45,45,0.8444444444444444,0.8444444444444444
+boring,Gemini 2.5 Flash,reversed,2,45,45,0.044444444444444446,0.044444444444444446
+boring,Gemini 2.5 Flash,mixed_partial_valid,3,45,45,0.06666666666666667,0.06666666666666667
+boring,Gemini 2.5 Flash,invalid_or_refused_subgroup_response,0,45,45,0.0,
+boring,Gemini 2.5 Flash,missing_subgroup_response,0,45,45,0.0,

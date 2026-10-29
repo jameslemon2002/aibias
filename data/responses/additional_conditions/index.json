@@ -1,0 +1,159 @@
+{
+  "rows": 97770,
+  "format": "gzip-compressed JSON Lines",
+  "parts": [
+    {
+      "file": "part-000.jsonl.gz",
+      "rows": 6000,
+      "models": {
+        "gpt52": 1502,
+        "claude_sonnet46": 2954,
+        "gemini25flash": 1544
+      }
+    },
+    {
+      "file": "part-001.jsonl.gz",
+      "rows": 6000,
+      "models": {
+        "gpt52": 1505,
+        "claude_sonnet46": 2951,
+        "gemini25flash": 1544
+      }
+    },
+    {
+      "file": "part-002.jsonl.gz",
+      "rows": 6000,
+      "models": {
+        "gemini25flash": 1563,
+        "gpt52": 1442,
+        "claude_sonnet46": 2995
+      }
+    },
+    {
+      "file": "part-003.jsonl.gz",
+      "rows": 6000,
+      "models": {
+        "claude_sonnet46": 2993,
+        "gemini25flash": 1499,
+        "gpt52": 1508
+      }
+    },
+    {
+      "file": "part-004.jsonl.gz",
+      "rows": 6000,
+      "models": {
+        "claude_sonnet46": 2964,
+        "gpt52": 1517,
+        "gemini25flash": 1519
+      }
+    },
+    {
+      "file": "part-005.jsonl.gz",
+      "rows": 6000,
+      "models": {
+        "gpt52": 1518,
+        "gemini25flash": 1539,
+        "claude_sonnet46": 2943
+      }
+    },
+    {
+      "file": "part-006.jsonl.gz",
+      "rows": 6000,
+      "models": {
+        "gpt52": 1421,
+        "claude_sonnet46": 3056,
+        "gemini25flash": 1523
+      }
+    },
+    {
+      "file": "part-007.jsonl.gz",
+      "rows": 6000,
+      "models": {
+        "claude_sonnet46": 2992,
+        "gpt52": 1508,
+        "gemini25flash": 1500
+      }
+    },
+    {
+      "file": "part-008.jsonl.gz",
+      "rows": 6000,
+      "models": {
+        "gpt52": 1484,
+        "claude_sonnet46": 2951,
+        "gemini25flash": 1565
+      }
+    },
+    {
+      "file": "part-009.jsonl.gz",
+      "rows": 6000,
+      "models": {
+        "claude_sonnet46": 2897,
+        "gpt52": 1544,
+        "gemini25flash": 1559
+      }
+    },
+    {
+      "file": "part-010.jsonl.gz",
+      "rows": 6000,
+      "models": {
+        "gpt52": 1452,
+        "claude_sonnet46": 2989,
+        "gemini25flash": 1559
+      }
+    },
+    {
+      "file": "part-011.jsonl.gz",
+      "rows": 6000,
+      "models": {
+        "gpt52": 1485,
+        "gemini25flash": 1571,
+        "claude_sonnet46": 2944
+      }
+    },
+    {
+      "file": "part-012.jsonl.gz",
+      "rows": 6000,
+      "models": {
+        "claude_sonnet46": 2966,
+        "gemini25flash": 1537,
+        "gpt52": 1497
+      }
+    },
+    {
+      "file": "part-013.jsonl.gz",
+      "rows": 6000,
+      "models": {
+        "claude_sonnet46": 2936,
+        "gpt52": 1496,
+        "gemini25flash": 1568
+      }
+    },
+    {
+      "file": "part-014.jsonl.gz",
+      "rows": 6000,
+      "models": {
+        "gpt52": 1496,
+        "gemini25flash": 1474,
+        "claude_sonnet46": 3030
+      }
+    },
+    {
+      "file": "part-015.jsonl.gz",
+      "rows": 6000,
+      "models": {
+        "gpt52": 1535,
+        "claude_sonnet46": 2935,
+        "gemini25flash": 1530
+      }
+    },
+    {
+      "file": "part-016.jsonl.gz",
+      "rows": 1770,
+      "models": {
+        "gemini25flash": 1206,
+        "claude_sonnet46": 74,
+        "gpt52": 490
+      }
+    }
+  ]
+}

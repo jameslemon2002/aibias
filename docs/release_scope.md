@@ -1,24 +1,7 @@
-# Release Scope
+# Release contents
 
-This public package covers the current manuscript's main-text and supplementary figure materials.
+This version contains the current manuscript's research data: source-linked street views, original generated descriptions, scores, human-reference comparisons, prompts, figure data, approved figures and measurement specifications.
 
-## Included analytical scope
+The main English descriptions, structured scores and current source tables cover all three primary models. Completed additional-condition records include the repeated, multilingual, definition, wording and finer-geography tasks available in the unified execution export. The source tables also include the retained measurements used in the final supplementary analyses. Dataset coverage and overlaps are described in the data dictionary.
 
-- open-perception main figures through released source tables
-- structured-perception main figures through released source tables
-- supplementary prompt and robustness materials
-- curated supplement figure regeneration
-
-## Not included
-
-- raw API-driven generation workflows
-- provider-specific street-view download pipelines
-- manuscript writing files
-- private local environment configuration
-
-## Rationale
-
-The full working tree mixes reproducible figure assets with provider-specific collection logic,
-private runtime settings, and exploratory code. This release isolates the portion that is
-appropriate for long-term public maintenance and manuscript review.
-
+Submission correspondence, manuscript drafts, account information and execution-service credentials are outside this research-data release.

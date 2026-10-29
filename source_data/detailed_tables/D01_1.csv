@@ -1,0 +1,13 @@
+Component,Design
+Global main,"3,000 images; 8 conditions; GPT-5.2, Claude Sonnet 4.6 and Gemini 2.5 Flash; one primary round"
+Main open-text outputs,"3,000 × 8 × 3 = 72,000 descriptions"
+Main structured outputs,"3,000 × 8 × 3 = 72,000 PP6 score sets"
+PP6 dimensions,"Safe, lively, wealthy, beautiful, boring and depressing"
+External perception reference,Six independently trained Place Pulse 2.0 models
+Global repeat,Same 200;8 conditions;3 total rounds
+"Scale, definition, language",Same 200; actual0–10; fixed PP6 definitions; Chinese/Spanish
+Country,Same 200;10 labels; two parents; one round
+City,Same 200; five US labels; one round
+Geograph main,"1,000 paired images/texts;270 nation-labeled images"
+Geograph tasks/repeats,"Same 200 concurrent impression/factual; original 50 impression images,3 rounds"
+SPECS,90 pairs/axis;15/dimension;30/axis repeated and swapped

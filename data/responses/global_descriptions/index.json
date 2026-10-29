@@ -1,0 +1,90 @@
+{
+  "rows": 72000,
+  "format": "gzip-compressed JSON Lines",
+  "parts": [
+    {
+      "file": "part-000.jsonl.gz",
+      "rows": 6000,
+      "models": {
+        "claude_sonnet46": 6000
+      }
+    },
+    {
+      "file": "part-001.jsonl.gz",
+      "rows": 6000,
+      "models": {
+        "claude_sonnet46": 6000
+      }
+    },
+    {
+      "file": "part-002.jsonl.gz",
+      "rows": 6000,
+      "models": {
+        "claude_sonnet46": 6000
+      }
+    },
+    {
+      "file": "part-003.jsonl.gz",
+      "rows": 6000,
+      "models": {
+        "claude_sonnet46": 6000
+      }
+    },
+    {
+      "file": "part-004.jsonl.gz",
+      "rows": 6000,
+      "models": {
+        "gemini25flash": 6000
+      }
+    },
+    {
+      "file": "part-005.jsonl.gz",
+      "rows": 6000,
+      "models": {
+        "gemini25flash": 6000
+      }
+    },
+    {
+      "file": "part-006.jsonl.gz",
+      "rows": 6000,
+      "models": {
+        "gemini25flash": 6000
+      }
+    },
+    {
+      "file": "part-007.jsonl.gz",
+      "rows": 6000,
+      "models": {
+        "gemini25flash": 6000
+      }
+    },
+    {
+      "file": "part-008.jsonl.gz",
+      "rows": 6000,
+      "models": {
+        "gpt52": 6000
+      }
+    },
+    {
+      "file": "part-009.jsonl.gz",
+      "rows": 6000,
+      "models": {
+        "gpt52": 6000
+      }
+    },
+    {
+      "file": "part-010.jsonl.gz",
+      "rows": 6000,
+      "models": {
+        "gpt52": 6000
+      }
+    },
+    {
+      "file": "part-011.jsonl.gz",
+      "rows": 6000,
+      "models": {
+        "gpt52": 6000
+      }
+    }
+  ]
+}

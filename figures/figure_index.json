@@ -1,0 +1,135 @@
+{
+  "main": [
+    "figures/main/Fig1.pdf",
+    "figures/main/Fig2.pdf",
+    "figures/main/Fig3.pdf",
+    "figures/main/Fig4.pdf",
+    "figures/main/Fig5.pdf"
+  ],
+  "supplement": [
+    {
+      "figure": "si_S1",
+      "file": "figures/supplement/si_S1.pdf"
+    },
+    {
+      "figure": "si_S2",
+      "file": "figures/supplement/si_S2.pdf"
+    },
+    {
+      "figure": "si_S3",
+      "file": "figures/supplement/si_S3.pdf"
+    },
+    {
+      "figure": "si_S4",
+      "file": "figures/supplement/si_S4.pdf"
+    },
+    {
+      "figure": "si_S5",
+      "file": "figures/supplement/si_S5.pdf"
+    },
+    {
+      "figure": "si_S6",
+      "file": "figures/supplement/si_S6.pdf"
+    },
+    {
+      "figure": "si_S7",
+      "file": "figures/supplement/si_S7.pdf"
+    },
+    {
+      "figure": "si_S8",
+      "file": "figures/supplement/si_S8.pdf"
+    },
+    {
+      "figure": "si_S9",
+      "file": "figures/supplement/si_S9.pdf"
+    },
+    {
+      "figure": "si_S10",
+      "file": "figures/supplement/si_S10.pdf"
+    },
+    {
+      "figure": "si_S11",
+      "file": "figures/supplement/si_S11.pdf"
+    },
+    {
+      "figure": "si_S12",
+      "file": "figures/supplement/si_S12.pdf"
+    },
+    {
+      "figure": "si_S12_cde",
+      "file": "figures/supplement/si_S12_cde.pdf"
+    },
+    {
+      "figure": "si_S13_compact",
+      "file": "figures/supplement/si_S13_compact.pdf"
+    },
+    {
+      "figure": "si_S14",
+      "file": "figures/supplement/si_S14.pdf"
+    },
+    {
+      "figure": "si_S15",
+      "file": "figures/supplement/si_S15.pdf"
+    },
+    {
+      "figure": "si_S16",
+      "file": "figures/supplement/si_S16.pdf"
+    },
+    {
+      "figure": "si_S16_cde",
+      "file": "figures/supplement/si_S16_cde.pdf"
+    },
+    {
+      "figure": "si_S16_fgh",
+      "file": "figures/supplement/si_S16_fgh.pdf"
+    },
+    {
+      "figure": "si_S17",
+      "file": "figures/supplement/si_S17.pdf"
+    },
+    {
+      "figure": "si_S18",
+      "file": "figures/supplement/si_S18.pdf"
+    },
+    {
+      "figure": "si_S18_cdef",
+      "file": "figures/supplement/si_S18_cdef.pdf"
+    },
+    {
+      "figure": "si_S19",
+      "file": "figures/supplement/si_S19.pdf"
+    },
+    {
+      "figure": "si_S20",
+      "file": "figures/supplement/si_S20.pdf"
+    },
+    {
+      "figure": "si_S21",
+      "file": "figures/supplement/si_S21.pdf"
+    },
+    {
+      "figure": "si_S22",
+      "file": "figures/supplement/si_S22.pdf"
+    },
+    {
+      "figure": "si_S23ab",
+      "file": "figures/supplement/si_S23ab.pdf"
+    },
+    {
+      "figure": "si_S23c",
+      "file": "figures/supplement/si_S23c.pdf"
+    },
+    {
+      "figure": "si_S24",
+      "file": "figures/supplement/si_S24.pdf"
+    },
+    {
+      "figure": "si_S25",
+      "file": "figures/supplement/si_S25.pdf"
+    },
+    {
+      "figure": "si_S26",
+      "file": "figures/supplement/si_S26.pdf"
+    }
+  ]
+}

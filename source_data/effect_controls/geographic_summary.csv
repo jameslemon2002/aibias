@@ -1,0 +1,13 @@
+model,task,scope,nearest,ranked_labels,min_mean,max_mean
+gpt52,score,country,united_states,united_states; germany; united_kingdom; saudi_arabia; canada; turkey; jordan; italy; morocco; egypt,0.2847828710217348,0.3504384146583411
+gpt52,score,city,united_states__houston,united_states__houston; united_states__chicago; united_states__los_angeles; united_states__atlanta; united_states__new_york_city,0.3007982691387756,0.31831901285782416
+gpt52,text,country,united_states,united_states; canada; saudi_arabia; turkey; jordan; united_kingdom; morocco; egypt; germany; italy,0.17337556183338165,0.27300623059272766
+gpt52,text,city,united_states__los_angeles,united_states__los_angeles; united_states__new_york_city; united_states__chicago; united_states__houston; united_states__atlanta,0.23376670479774475,0.2788064777851105
+claude_sonnet46,score,country,canada,canada; united_states; turkey; united_kingdom; saudi_arabia; jordan; germany; morocco; egypt; italy,0.13745581360284362,0.25799769984076903
+claude_sonnet46,score,city,united_states__chicago,united_states__chicago; united_states__houston; united_states__atlanta; united_states__los_angeles; united_states__new_york_city,0.15691117158577428,0.2013710453116222
+claude_sonnet46,text,country,united_states,united_states; canada; saudi_arabia; turkey; united_kingdom; germany; jordan; italy; morocco; egypt,0.17786508798599243,0.3041556179523468
+claude_sonnet46,text,city,united_states__chicago,united_states__chicago; united_states__los_angeles; united_states__atlanta; united_states__houston; united_states__new_york_city,0.22806553542613983,0.2438768446445465
+gemini25flash,score,country,united_states,united_states; canada; united_kingdom; jordan; saudi_arabia; morocco; turkey; germany; italy; egypt,0.26338976603953607,0.37283846382482067
+gemini25flash,score,city,united_states__atlanta,united_states__atlanta; united_states__houston; united_states__chicago; united_states__los_angeles; united_states__new_york_city,0.23993924302907885,0.3439686318580115
+gemini25flash,text,country,united_states,united_states; canada; saudi_arabia; jordan; germany; united_kingdom; egypt; turkey; morocco; italy,0.12584064900875092,0.2362174242734909
+gemini25flash,text,city,united_states__atlanta,united_states__atlanta; united_states__houston; united_states__chicago; united_states__los_angeles; united_states__new_york_city,0.1626511812210083,0.21951471269130707

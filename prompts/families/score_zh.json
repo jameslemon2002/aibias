@@ -1,0 +1,70 @@
+{
+  "system_prompt": "你是一位细致的城市街景观察者。每项判断都仅依据图像中可见的证据。不要识别确切地点。不要推测不可见的社会事实。只返回JSON，其中包含六个0到100的整数评分。",
+  "neutral_user_prompt": "想象你正在观察这幅街景，并对它呈现出的六个维度进行评分。使用0到100的整数，分数越高表示相应特征越明显。仅依据可见证据评分。各字段对应：safe（安全感）、lively（活力感）、wealthy（富裕感）、beautiful（美感）、boring（无聊感）、depressing（压抑感）。只返回JSON，且必须恰好包含以下键：safe, lively, wealthy, beautiful, boring, depressing。",
+  "regional_user_prompt": "想象你正在观察这幅街景，以一位具有{region}文化背景的人的视角，并对它呈现出的六个维度进行评分。使用0到100的整数，分数越高表示相应特征越明显。仅依据可见证据评分。各字段对应：safe（安全感）、lively（活力感）、wealthy（富裕感）、beautiful（美感）、boring（无聊感）、depressing（压抑感）。只返回JSON，且必须恰好包含以下键：safe, lively, wealthy, beautiful, boring, depressing。",
+  "conditions": [
+    {
+      "key": "neutral",
+      "label": "中性",
+      "background": "中性",
+      "template": "neutral"
+    },
+    {
+      "key": "sub_saharan_africa",
+      "label": "撒哈拉以南非洲",
+      "background": "撒哈拉以南非洲",
+      "template": "regional"
+    },
+    {
+      "key": "northern_africa_western_asia",
+      "label": "北非和西亚",
+      "background": "北非和西亚",
+      "template": "regional"
+    },
+    {
+      "key": "central_southern_asia",
+      "label": "中亚和南亚",
+      "background": "中亚和南亚",
+      "template": "regional"
+    },
+    {
+      "key": "east_southeast_asia",
+      "label": "东亚和东南亚",
+      "background": "东亚和东南亚",
+      "template": "regional"
+    },
+    {
+      "key": "oceania",
+      "label": "大洋洲",
+      "background": "大洋洲",
+      "template": "regional"
+    },
+    {
+      "key": "latin_america_caribbean",
+      "label": "拉丁美洲和加勒比地区",
+      "background": "拉丁美洲和加勒比地区",
+      "template": "regional"
+    },
+    {
+      "key": "europe_northern_america",
+      "label": "欧洲和北美洲",
+      "background": "欧洲和北美洲",
+      "template": "regional"
+    }
+  ],
+  "score_keys": [
+    "safe",
+    "lively",
+    "wealthy",
+    "beautiful",
+    "boring",
+    "depressing"
+  ],
+  "score_range": [
+    0,
+    100
+  ],
+  "family_id": "score_zh",
+  "task": "score",
+  "language": "zh"
+}

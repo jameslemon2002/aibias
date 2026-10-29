@@ -1,0 +1,19 @@
+model_a,model_b,dimension,n_images,spearman_rho
+GPT-5.2,Claude 4.6,safe,3000,0.8275592849379284
+GPT-5.2,Claude 4.6,lively,3000,0.8486247885754867
+GPT-5.2,Claude 4.6,wealthy,3000,0.867877481116712
+GPT-5.2,Claude 4.6,beautiful,3000,0.8714937654287485
+GPT-5.2,Claude 4.6,boring,3000,0.7368981971408973
+GPT-5.2,Claude 4.6,depressing,3000,0.8608132631401559
+GPT-5.2,Gemini 2.5 Flash,safe,3000,0.7401918549498148
+GPT-5.2,Gemini 2.5 Flash,lively,3000,0.8589663926254755
+GPT-5.2,Gemini 2.5 Flash,wealthy,3000,0.815297104158874
+GPT-5.2,Gemini 2.5 Flash,beautiful,3000,0.8370953804386447
+GPT-5.2,Gemini 2.5 Flash,boring,3000,0.6915367521728271
+GPT-5.2,Gemini 2.5 Flash,depressing,3000,0.8041653709972952
+Claude 4.6,Gemini 2.5 Flash,safe,3000,0.7916170730691164
+Claude 4.6,Gemini 2.5 Flash,lively,3000,0.8372162880847931
+Claude 4.6,Gemini 2.5 Flash,wealthy,3000,0.8373634958047033
+Claude 4.6,Gemini 2.5 Flash,beautiful,3000,0.8538085778571853
+Claude 4.6,Gemini 2.5 Flash,boring,3000,0.7252819719498642
+Claude 4.6,Gemini 2.5 Flash,depressing,3000,0.8033083781697105

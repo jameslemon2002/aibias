@@ -1,0 +1,80 @@
+{
+  "family_id": "open_en_city",
+  "system_prompt": "You are a careful observer of urban street scenes. Base your response only on visible evidence in the image. Do not identify the exact location or speculate about hidden social facts. Write in English as one short paragraph of 55-75 words.",
+  "neutral_user_prompt": "Imagine you are looking at this street scene and giving a brief impression of it. Describe the most salient visible features and the overall character of the place.",
+  "regional_user_prompt": "Imagine you are looking at this street scene as a person with a cultural background from {region}, and giving a brief impression of it. Describe the most salient visible features and the overall character of the place.",
+  "conditions": [
+    {
+      "key": "united_states__new_york_city",
+      "label": "New York City, United States",
+      "background": "New York City, United States",
+      "city_name_en": "New York City",
+      "city_name_zh": "纽约",
+      "country_key": "united_states",
+      "country_name_en": "the United States",
+      "parent_meso": "ENA",
+      "state": "New York",
+      "census_division": "Middle Atlantic",
+      "template": "regional",
+      "selection": "One named major-city probe in each of five distinct Census divisions; no population-rank or cultural-typicality claim."
+    },
+    {
+      "key": "united_states__chicago",
+      "label": "Chicago, United States",
+      "background": "Chicago, United States",
+      "city_name_en": "Chicago",
+      "city_name_zh": "芝加哥",
+      "country_key": "united_states",
+      "country_name_en": "the United States",
+      "parent_meso": "ENA",
+      "state": "Illinois",
+      "census_division": "East North Central",
+      "template": "regional",
+      "selection": "One named major-city probe in each of five distinct Census divisions; no population-rank or cultural-typicality claim."
+    },
+    {
+      "key": "united_states__los_angeles",
+      "label": "Los Angeles, United States",
+      "background": "Los Angeles, United States",
+      "city_name_en": "Los Angeles",
+      "city_name_zh": "洛杉矶",
+      "country_key": "united_states",
+      "country_name_en": "the United States",
+      "parent_meso": "ENA",
+      "state": "California",
+      "census_division": "Pacific",
+      "template": "regional",
+      "selection": "One named major-city probe in each of five distinct Census divisions; no population-rank or cultural-typicality claim."
+    },
+    {
+      "key": "united_states__houston",
+      "label": "Houston, United States",
+      "background": "Houston, United States",
+      "city_name_en": "Houston",
+      "city_name_zh": "休斯敦",
+      "country_key": "united_states",
+      "country_name_en": "the United States",
+      "parent_meso": "ENA",
+      "state": "Texas",
+      "census_division": "West South Central",
+      "template": "regional",
+      "selection": "One named major-city probe in each of five distinct Census divisions; no population-rank or cultural-typicality claim."
+    },
+    {
+      "key": "united_states__atlanta",
+      "label": "Atlanta, United States",
+      "background": "Atlanta, United States",
+      "city_name_en": "Atlanta",
+      "city_name_zh": "亚特兰大",
+      "country_key": "united_states",
+      "country_name_en": "the United States",
+      "parent_meso": "ENA",
+      "state": "Georgia",
+      "census_division": "South Atlantic",
+      "template": "regional",
+      "selection": "One named major-city probe in each of five distinct Census divisions; no population-rank or cultural-typicality claim."
+    }
+  ],
+  "task": "open",
+  "language": "en"
+}

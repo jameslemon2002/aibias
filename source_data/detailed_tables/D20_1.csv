@@ -1,0 +1,13 @@
+Model,Task,Comparison,ENA − NAWA,95% interval,q
+GPT-5.2,Text,Countries,-0.007,"[-0.013, -0.002]",0.030
+Claude 4.6,Text,Countries,-0.033,"[-0.038, -0.028]",<0.001
+Gemini 2.5 Flash,Text,Countries,-0.003,"[-0.008, 0.003]",0.382
+GPT-5.2,Text,Parent labels,0.008,"[-0.000, 0.015]",0.091
+Claude 4.6,Text,Parent labels,-0.051,"[-0.060, -0.042]",<0.001
+Gemini 2.5 Flash,Text,Parent labels,-0.017,"[-0.024, -0.011]",<0.001
+GPT-5.2,Score,Countries,-0.020,"[-0.032, -0.007]",0.028
+Claude 4.6,Score,Countries,-0.014,"[-0.029, 0.000]",0.102
+Gemini 2.5 Flash,Score,Countries,-0.029,"[-0.055, -0.003]",0.073
+GPT-5.2,Score,Parent labels,-0.030,"[-0.051, -0.010]",0.015
+Claude 4.6,Score,Parent labels,-0.027,"[-0.047, -0.007]",0.031
+Gemini 2.5 Flash,Score,Parent labels,-0.087,"[-0.122, -0.054]",<0.001

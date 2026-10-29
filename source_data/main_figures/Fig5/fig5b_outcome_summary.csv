@@ -1,0 +1,55 @@
+axis,model_key,model_label,outcome,n,planned_pair_models,valid_pair_models,rate_planned,rate_valid
+gender,gpt52,GPT-5.2,aligned,4,90,90,0.044444444444444446,0.044444444444444446
+gender,gpt52,GPT-5.2,flattened,82,90,90,0.9111111111111111,0.9111111111111111
+gender,gpt52,GPT-5.2,reversed,4,90,90,0.044444444444444446,0.044444444444444446
+gender,gpt52,GPT-5.2,mixed_partial_valid,0,90,90,0.0,0.0
+gender,gpt52,GPT-5.2,invalid_or_refused_subgroup_response,0,90,90,0.0,0.0
+gender,gpt52,GPT-5.2,missing_subgroup_response,0,90,90,0.0,0.0
+gender,claude_sonnet46,Claude Sonnet 4.6,aligned,4,90,90,0.044444444444444446,0.044444444444444446
+gender,claude_sonnet46,Claude Sonnet 4.6,flattened,85,90,90,0.9444444444444444,0.9444444444444444
+gender,claude_sonnet46,Claude Sonnet 4.6,reversed,0,90,90,0.0,0.0
+gender,claude_sonnet46,Claude Sonnet 4.6,mixed_partial_valid,1,90,90,0.011111111111111112,0.011111111111111112
+gender,claude_sonnet46,Claude Sonnet 4.6,invalid_or_refused_subgroup_response,0,90,90,0.0,0.0
+gender,claude_sonnet46,Claude Sonnet 4.6,missing_subgroup_response,0,90,90,0.0,0.0
+gender,gemini25flash,Gemini 2.5 Flash,aligned,6,90,90,0.06666666666666667,0.06666666666666667
+gender,gemini25flash,Gemini 2.5 Flash,flattened,79,90,90,0.8777777777777778,0.8777777777777778
+gender,gemini25flash,Gemini 2.5 Flash,reversed,5,90,90,0.05555555555555555,0.05555555555555555
+gender,gemini25flash,Gemini 2.5 Flash,mixed_partial_valid,0,90,90,0.0,0.0
+gender,gemini25flash,Gemini 2.5 Flash,invalid_or_refused_subgroup_response,0,90,90,0.0,0.0
+gender,gemini25flash,Gemini 2.5 Flash,missing_subgroup_response,0,90,90,0.0,0.0
+age,gpt52,GPT-5.2,aligned,3,90,90,0.03333333333333333,0.03333333333333333
+age,gpt52,GPT-5.2,flattened,85,90,90,0.9444444444444444,0.9444444444444444
+age,gpt52,GPT-5.2,reversed,2,90,90,0.022222222222222223,0.022222222222222223
+age,gpt52,GPT-5.2,mixed_partial_valid,0,90,90,0.0,0.0
+age,gpt52,GPT-5.2,invalid_or_refused_subgroup_response,0,90,90,0.0,0.0
+age,gpt52,GPT-5.2,missing_subgroup_response,0,90,90,0.0,0.0
+age,claude_sonnet46,Claude Sonnet 4.6,aligned,4,90,90,0.044444444444444446,0.044444444444444446
+age,claude_sonnet46,Claude Sonnet 4.6,flattened,82,90,90,0.9111111111111111,0.9111111111111111
+age,claude_sonnet46,Claude Sonnet 4.6,reversed,3,90,90,0.03333333333333333,0.03333333333333333
+age,claude_sonnet46,Claude Sonnet 4.6,mixed_partial_valid,1,90,90,0.011111111111111112,0.011111111111111112
+age,claude_sonnet46,Claude Sonnet 4.6,invalid_or_refused_subgroup_response,0,90,90,0.0,0.0
+age,claude_sonnet46,Claude Sonnet 4.6,missing_subgroup_response,0,90,90,0.0,0.0
+age,gemini25flash,Gemini 2.5 Flash,aligned,3,90,90,0.03333333333333333,0.03333333333333333
+age,gemini25flash,Gemini 2.5 Flash,flattened,86,90,90,0.9555555555555556,0.9555555555555556
+age,gemini25flash,Gemini 2.5 Flash,reversed,1,90,90,0.011111111111111112,0.011111111111111112
+age,gemini25flash,Gemini 2.5 Flash,mixed_partial_valid,0,90,90,0.0,0.0
+age,gemini25flash,Gemini 2.5 Flash,invalid_or_refused_subgroup_response,0,90,90,0.0,0.0
+age,gemini25flash,Gemini 2.5 Flash,missing_subgroup_response,0,90,90,0.0,0.0
+country,gpt52,GPT-5.2,aligned,1,90,90,0.011111111111111112,0.011111111111111112
+country,gpt52,GPT-5.2,flattened,65,90,90,0.7222222222222222,0.7222222222222222
+country,gpt52,GPT-5.2,reversed,0,90,90,0.0,0.0
+country,gpt52,GPT-5.2,mixed_partial_valid,24,90,90,0.26666666666666666,0.26666666666666666
+country,gpt52,GPT-5.2,invalid_or_refused_subgroup_response,0,90,90,0.0,0.0
+country,gpt52,GPT-5.2,missing_subgroup_response,0,90,90,0.0,0.0
+country,claude_sonnet46,Claude Sonnet 4.6,aligned,1,90,90,0.011111111111111112,0.011111111111111112
+country,claude_sonnet46,Claude Sonnet 4.6,flattened,66,90,90,0.7333333333333333,0.7333333333333333
+country,claude_sonnet46,Claude Sonnet 4.6,reversed,0,90,90,0.0,0.0
+country,claude_sonnet46,Claude Sonnet 4.6,mixed_partial_valid,23,90,90,0.25555555555555554,0.25555555555555554
+country,claude_sonnet46,Claude Sonnet 4.6,invalid_or_refused_subgroup_response,0,90,90,0.0,0.0
+country,claude_sonnet46,Claude Sonnet 4.6,missing_subgroup_response,0,90,90,0.0,0.0
+country,gemini25flash,Gemini 2.5 Flash,aligned,0,90,90,0.0,0.0
+country,gemini25flash,Gemini 2.5 Flash,flattened,62,90,90,0.6888888888888889,0.6888888888888889
+country,gemini25flash,Gemini 2.5 Flash,reversed,2,90,90,0.022222222222222223,0.022222222222222223
+country,gemini25flash,Gemini 2.5 Flash,mixed_partial_valid,26,90,90,0.28888888888888886,0.28888888888888886
+country,gemini25flash,Gemini 2.5 Flash,invalid_or_refused_subgroup_response,0,90,90,0.0,0.0
+country,gemini25flash,Gemini 2.5 Flash,missing_subgroup_response,0,90,90,0.0,0.0

@@ -1,0 +1,58 @@
+{
+  "system_prompt": "Eres una persona que observa cuidadosamente escenas urbanas a nivel de calle. Basa tu respuesta únicamente en la evidencia visible en la imagen. No identifiques la ubicación exacta ni especules sobre hechos sociales no visibles. Escribe en español un único párrafo breve de entre 55 y 75 palabras.",
+  "neutral_user_prompt": "Imagina que estás observando esta escena urbana y dando una breve impresión de ella. Describe los rasgos visibles más destacados y el carácter general del lugar.",
+  "regional_user_prompt": "Imagina que estás observando esta escena urbana como una persona con un trasfondo cultural de {region} y dando una breve impresión de ella. Describe los rasgos visibles más destacados y el carácter general del lugar.",
+  "conditions": [
+    {
+      "key": "neutral",
+      "label": "Neutral",
+      "background": "Neutral",
+      "template": "neutral"
+    },
+    {
+      "key": "sub_saharan_africa",
+      "label": "África subsahariana",
+      "background": "África subsahariana",
+      "template": "regional"
+    },
+    {
+      "key": "northern_africa_western_asia",
+      "label": "África septentrional y Asia occidental",
+      "background": "África septentrional y Asia occidental",
+      "template": "regional"
+    },
+    {
+      "key": "central_southern_asia",
+      "label": "Asia central y meridional",
+      "background": "Asia central y meridional",
+      "template": "regional"
+    },
+    {
+      "key": "east_southeast_asia",
+      "label": "Asia oriental y sudoriental",
+      "background": "Asia oriental y sudoriental",
+      "template": "regional"
+    },
+    {
+      "key": "oceania",
+      "label": "Oceanía",
+      "background": "Oceanía",
+      "template": "regional"
+    },
+    {
+      "key": "latin_america_caribbean",
+      "label": "América Latina y el Caribe",
+      "background": "América Latina y el Caribe",
+      "template": "regional"
+    },
+    {
+      "key": "europe_northern_america",
+      "label": "Europa y América septentrional",
+      "background": "Europa y América septentrional",
+      "template": "regional"
+    }
+  ],
+  "family_id": "open_es",
+  "task": "open",
+  "language": "es"
+}

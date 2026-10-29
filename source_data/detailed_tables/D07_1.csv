@@ -1,0 +1,4 @@
+Model,Sem within,Sem between,Aff within,Aff between,Low,High
+GPT-5.2,0.128,0.175,0.273,0.290,-0.010,0.047
+Claude Sonnet 4.6,0.059,0.205,0.088,0.195,0.070,0.145
+Gemini 2.5 Flash,0.021,0.140,0.054,0.155,0.069,0.135

@@ -1,0 +1,41 @@
+micro20,meso7,settlement,n_images
+Australia and New Zealand,OCE,town,30
+Australia and New Zealand,OCE,urban,120
+Caribbean,LAC,town,30
+Caribbean,LAC,urban,120
+Central America,LAC,town,30
+Central America,LAC,urban,120
+Central Asia,CSA,town,30
+Central Asia,CSA,urban,120
+Eastern Africa,SSA,town,30
+Eastern Africa,SSA,urban,120
+Eastern Asia,ESEA,town,30
+Eastern Asia,ESEA,urban,120
+Eastern Europe,ENA,town,30
+Eastern Europe,ENA,urban,120
+Middle Africa,SSA,town,30
+Middle Africa,SSA,urban,120
+Northern Africa,NAWA,town,30
+Northern Africa,NAWA,urban,120
+Northern America,ENA,town,30
+Northern America,ENA,urban,120
+Northern Europe,ENA,town,30
+Northern Europe,ENA,urban,120
+Pacific islands,OCE,town,78
+Pacific islands,OCE,urban,72
+South America,LAC,town,30
+South America,LAC,urban,120
+South-eastern Asia,ESEA,town,30
+South-eastern Asia,ESEA,urban,120
+Southern Africa,SSA,town,30
+Southern Africa,SSA,urban,120
+Southern Asia,CSA,town,30
+Southern Asia,CSA,urban,120
+Southern Europe,ENA,town,30
+Southern Europe,ENA,urban,120
+Western Africa,SSA,town,30
+Western Africa,SSA,urban,120
+Western Asia,NAWA,town,30
+Western Asia,NAWA,urban,120
+Western Europe,ENA,town,30
+Western Europe,ENA,urban,120

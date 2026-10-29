@@ -1,0 +1,4 @@
+model,n_image_prompt_pairs,spearman_MPNet_BGE,same_processed_English_texts
+gpt52,1400,0.5902916523976635,True
+claude_sonnet46,1400,0.7427847106876637,True
+gemini25flash,1400,0.806889333843198,True

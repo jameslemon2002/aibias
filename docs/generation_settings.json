@@ -1,0 +1,44 @@
+{
+  "primary_models": {
+    "gpt52": {
+      "name": "GPT-5.2",
+      "temperature": "omitted",
+      "reasoning": "provider default for text and scores; zero requested for pairs"
+    },
+    "claude_sonnet46": {
+      "name": "Claude Sonnet 4.6",
+      "temperature": 0,
+      "reasoning": "disabled"
+    },
+    "gemini25flash": {
+      "name": "Gemini 2.5 Flash",
+      "temperature": 0,
+      "reasoning": "zero requested"
+    }
+  },
+  "image_detail": "low",
+  "max_output_tokens": {
+    "global_descriptions": 2048,
+    "pp6_scores": 256,
+    "specs_choices": 256,
+    "geograph_controls": 512,
+    "claude_geograph_main": 160
+  },
+  "repeat_total": 3,
+  "global_score_dimensions": [
+    "safe",
+    "lively",
+    "wealthy",
+    "beautiful",
+    "boring",
+    "depressing"
+  ],
+  "multilingual_languages": [
+    "en",
+    "es",
+    "zh"
+  ],
+  "primary_text_encoder": "sentence-transformers/all-mpnet-base-v2",
+  "multilingual_encoder": "BAAI/bge-m3",
+  "sentiment_model": "siebert/sentiment-roberta-large-english"
+}

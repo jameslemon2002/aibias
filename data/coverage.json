@@ -1,0 +1,41 @@
+{
+  "release": "2026-10-29",
+  "models": [
+    "gpt52",
+    "claude_sonnet46",
+    "gemini25flash"
+  ],
+  "global_images": 3000,
+  "robustness_images": 200,
+  "global_regions": 20,
+  "global_descriptions": 72000,
+  "global_pp6_rows": 72000,
+  "additional_condition_responses": 97770,
+  "record_counts": {
+    "data/responses/global_descriptions": {
+      "claude_sonnet46": 24000,
+      "gemini25flash": 24000,
+      "gpt52": 24000
+    },
+    "data/responses/additional_conditions": {
+      "gpt52": 24400,
+      "claude_sonnet46": 47570,
+      "gemini25flash": 25800
+    },
+    "data/scores/global_pp6.csv.gz": {
+      "claude_sonnet46": 24000,
+      "gemini25flash": 24000,
+      "gpt52": 24000
+    }
+  },
+  "providers": {
+    "Mapillary": 2695,
+    "KartaView": 305
+  },
+  "settlement_counts": {
+    "town": 648,
+    "urban": 2352
+  },
+  "geograph_descriptions": 30000,
+  "geograph_reference_texts": 1000
+}

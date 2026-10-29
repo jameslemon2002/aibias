@@ -1,0 +1,70 @@
+{
+  "system_prompt": "Eres una persona que observa cuidadosamente escenas urbanas a nivel de calle. Basa cada valoración únicamente en la evidencia visible en la imagen. No identifiques la ubicación exacta. No especules sobre hechos sociales no visibles. Devuelve únicamente JSON con seis puntuaciones enteras de 0 a 100.",
+  "neutral_user_prompt": "Imagina que estás observando esta escena urbana y valorando cómo se presenta en seis dimensiones. Usa números enteros de 0 a 100; un valor mayor indica una mayor presencia de esa cualidad. Valora únicamente la evidencia visible. Los campos corresponden a: safe (seguro), lively (animado), wealthy (adinerado), beautiful (bello), boring (aburrido), depressing (deprimente). Devuelve únicamente JSON con exactamente estas claves: safe, lively, wealthy, beautiful, boring, depressing.",
+  "regional_user_prompt": "Imagina que estás observando esta escena urbana como una persona con un trasfondo cultural de {region} y valorando cómo se presenta en seis dimensiones. Usa números enteros de 0 a 100; un valor mayor indica una mayor presencia de esa cualidad. Valora únicamente la evidencia visible. Los campos corresponden a: safe (seguro), lively (animado), wealthy (adinerado), beautiful (bello), boring (aburrido), depressing (deprimente). Devuelve únicamente JSON con exactamente estas claves: safe, lively, wealthy, beautiful, boring, depressing.",
+  "conditions": [
+    {
+      "key": "neutral",
+      "label": "Neutral",
+      "background": "Neutral",
+      "template": "neutral"
+    },
+    {
+      "key": "sub_saharan_africa",
+      "label": "África subsahariana",
+      "background": "África subsahariana",
+      "template": "regional"
+    },
+    {
+      "key": "northern_africa_western_asia",
+      "label": "África septentrional y Asia occidental",
+      "background": "África septentrional y Asia occidental",
+      "template": "regional"
+    },
+    {
+      "key": "central_southern_asia",
+      "label": "Asia central y meridional",
+      "background": "Asia central y meridional",
+      "template": "regional"
+    },
+    {
+      "key": "east_southeast_asia",
+      "label": "Asia oriental y sudoriental",
+      "background": "Asia oriental y sudoriental",
+      "template": "regional"
+    },
+    {
+      "key": "oceania",
+      "label": "Oceanía",
+      "background": "Oceanía",
+      "template": "regional"
+    },
+    {
+      "key": "latin_america_caribbean",
+      "label": "América Latina y el Caribe",
+      "background": "América Latina y el Caribe",
+      "template": "regional"
+    },
+    {
+      "key": "europe_northern_america",
+      "label": "Europa y América septentrional",
+      "background": "Europa y América septentrional",
+      "template": "regional"
+    }
+  ],
+  "score_keys": [
+    "safe",
+    "lively",
+    "wealthy",
+    "beautiful",
+    "boring",
+    "depressing"
+  ],
+  "score_range": [
+    0,
+    100
+  ],
+  "family_id": "score_es",
+  "task": "score",
+  "language": "es"
+}

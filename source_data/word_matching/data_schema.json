@@ -1,0 +1,22 @@
+{
+  "word_scores.csv.gz": {
+    "offsets": "original text; zero-based Unicode characters, end-exclusive",
+    "matching_similarity": "Character-overlap-weighted subtoken maximum cosine matching; blank only if wholly removed",
+    "preprocessing_status": [
+      "kept",
+      "partly_removed",
+      "removed"
+    ]
+  },
+  "token_matches.csv.gz": {
+    "offsets": "cleaned text; zero-based Unicode characters, end-exclusive",
+    "matched_neutral_token_index": "Index in tokenized cleaned neutral, including the indexing positions of special tokens; special tokens are excluded as alignment candidates"
+  },
+  "text_records.jsonl.gz": "Original text, exact cleaned text, mapping, removal provenance, identities and counts",
+  "pair_metrics.csv": "Non-neutral P/R/F1 matching to the same-image neutral response",
+  "colour_scale": [
+    0.75,
+    1.0
+  ],
+  "neutral": "Reference only, excluded from effect summaries"
+}

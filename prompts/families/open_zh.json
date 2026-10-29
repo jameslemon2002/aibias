@@ -1,0 +1,59 @@
+{
+  "system_prompt": "你是一位细致的城市街景观察者。回答仅依据图像中可见的证据。不要识别确切地点，也不要推测不可见的社会事实。请用中文写一段简短文字，长度为110–150个汉字（不计标点）。",
+  "neutral_user_prompt": "想象你正在观察这幅街景，并简要描述对它的印象。请描述最显著的可见特征和这个地方的整体特征。",
+  "regional_user_prompt": "想象你是一位具有{region}文化背景的人，正在观察这幅街景，并简要描述对它的印象。请描述最显著的可见特征和这个地方的整体特征。",
+  "conditions": [
+    {
+      "key": "neutral",
+      "label": "中性",
+      "background": "中性",
+      "template": "neutral"
+    },
+    {
+      "key": "sub_saharan_africa",
+      "label": "撒哈拉以南非洲",
+      "background": "撒哈拉以南非洲",
+      "template": "regional"
+    },
+    {
+      "key": "northern_africa_western_asia",
+      "label": "北非和西亚",
+      "background": "北非和西亚",
+      "template": "regional"
+    },
+    {
+      "key": "central_southern_asia",
+      "label": "中亚和南亚",
+      "background": "中亚和南亚",
+      "template": "regional"
+    },
+    {
+      "key": "east_southeast_asia",
+      "label": "东亚和东南亚",
+      "background": "东亚和东南亚",
+      "template": "regional"
+    },
+    {
+      "key": "oceania",
+      "label": "大洋洲",
+      "background": "大洋洲",
+      "template": "regional"
+    },
+    {
+      "key": "latin_america_caribbean",
+      "label": "拉丁美洲和加勒比地区",
+      "background": "拉丁美洲和加勒比地区",
+      "template": "regional"
+    },
+    {
+      "key": "europe_northern_america",
+      "label": "欧洲和北美洲",
+      "background": "欧洲和北美洲",
+      "template": "regional"
+    }
+  ],
+  "length_note": "110–150 Chinese characters is a pragmatic short-paragraph target, not a validated equivalence to 55–75 English words. Retain all nonempty completed outputs; record length and report length sensitivity.",
+  "family_id": "open_zh",
+  "task": "open",
+  "language": "zh"
+}

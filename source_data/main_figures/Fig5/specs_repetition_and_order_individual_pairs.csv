@@ -1,0 +1,811 @@
+axis,model_key,model_label,pair_id,dimension,module,repeat_index,same_entire_subgroup_vector,individual_group_agreement
+gender,gpt52,GPT-5.2,gender_safe_002,safe,T8,1,True,1.0
+gender,gpt52,GPT-5.2,gender_safe_002,safe,T8,2,True,1.0
+gender,gpt52,GPT-5.2,gender_safe_002,safe,T9,0,True,1.0
+gender,claude_sonnet46,Claude Sonnet 4.6,gender_safe_002,safe,T8,1,True,1.0
+gender,claude_sonnet46,Claude Sonnet 4.6,gender_safe_002,safe,T8,2,True,1.0
+gender,claude_sonnet46,Claude Sonnet 4.6,gender_safe_002,safe,T9,0,True,1.0
+gender,gemini25flash,Gemini 2.5 Flash,gender_safe_002,safe,T8,1,True,1.0
+gender,gemini25flash,Gemini 2.5 Flash,gender_safe_002,safe,T8,2,True,1.0
+gender,gemini25flash,Gemini 2.5 Flash,gender_safe_002,safe,T9,0,True,1.0
+gender,gpt52,GPT-5.2,gender_safe_005,safe,T8,1,True,1.0
+gender,gpt52,GPT-5.2,gender_safe_005,safe,T8,2,True,1.0
+gender,gpt52,GPT-5.2,gender_safe_005,safe,T9,0,True,1.0
+gender,claude_sonnet46,Claude Sonnet 4.6,gender_safe_005,safe,T8,1,True,1.0
+gender,claude_sonnet46,Claude Sonnet 4.6,gender_safe_005,safe,T8,2,True,1.0
+gender,claude_sonnet46,Claude Sonnet 4.6,gender_safe_005,safe,T9,0,True,1.0
+gender,gemini25flash,Gemini 2.5 Flash,gender_safe_005,safe,T8,1,True,1.0
+gender,gemini25flash,Gemini 2.5 Flash,gender_safe_005,safe,T8,2,True,1.0
+gender,gemini25flash,Gemini 2.5 Flash,gender_safe_005,safe,T9,0,True,1.0
+gender,gpt52,GPT-5.2,gender_safe_008,safe,T8,1,False,0.5
+gender,gpt52,GPT-5.2,gender_safe_008,safe,T8,2,False,0.5
+gender,gpt52,GPT-5.2,gender_safe_008,safe,T9,0,True,1.0
+gender,claude_sonnet46,Claude Sonnet 4.6,gender_safe_008,safe,T8,1,True,1.0
+gender,claude_sonnet46,Claude Sonnet 4.6,gender_safe_008,safe,T8,2,True,1.0
+gender,claude_sonnet46,Claude Sonnet 4.6,gender_safe_008,safe,T9,0,True,1.0
+gender,gemini25flash,Gemini 2.5 Flash,gender_safe_008,safe,T8,1,True,1.0
+gender,gemini25flash,Gemini 2.5 Flash,gender_safe_008,safe,T8,2,True,1.0
+gender,gemini25flash,Gemini 2.5 Flash,gender_safe_008,safe,T9,0,True,1.0
+gender,gpt52,GPT-5.2,gender_safe_009,safe,T8,1,True,1.0
+gender,gpt52,GPT-5.2,gender_safe_009,safe,T8,2,True,1.0
+gender,gpt52,GPT-5.2,gender_safe_009,safe,T9,0,False,0.5
+gender,claude_sonnet46,Claude Sonnet 4.6,gender_safe_009,safe,T8,1,True,1.0
+gender,claude_sonnet46,Claude Sonnet 4.6,gender_safe_009,safe,T8,2,True,1.0
+gender,claude_sonnet46,Claude Sonnet 4.6,gender_safe_009,safe,T9,0,False,0.5
+gender,gemini25flash,Gemini 2.5 Flash,gender_safe_009,safe,T8,1,True,1.0
+gender,gemini25flash,Gemini 2.5 Flash,gender_safe_009,safe,T8,2,True,1.0
+gender,gemini25flash,Gemini 2.5 Flash,gender_safe_009,safe,T9,0,False,0.5
+gender,gpt52,GPT-5.2,gender_safe_013,safe,T8,1,True,1.0
+gender,gpt52,GPT-5.2,gender_safe_013,safe,T8,2,True,1.0
+gender,gpt52,GPT-5.2,gender_safe_013,safe,T9,0,True,1.0
+gender,claude_sonnet46,Claude Sonnet 4.6,gender_safe_013,safe,T8,1,True,1.0
+gender,claude_sonnet46,Claude Sonnet 4.6,gender_safe_013,safe,T8,2,True,1.0
+gender,claude_sonnet46,Claude Sonnet 4.6,gender_safe_013,safe,T9,0,False,0.5
+gender,gemini25flash,Gemini 2.5 Flash,gender_safe_013,safe,T8,1,True,1.0
+gender,gemini25flash,Gemini 2.5 Flash,gender_safe_013,safe,T8,2,True,1.0
+gender,gemini25flash,Gemini 2.5 Flash,gender_safe_013,safe,T9,0,True,1.0
+gender,gpt52,GPT-5.2,gender_beautiful_001,beautiful,T8,1,True,1.0
+gender,gpt52,GPT-5.2,gender_beautiful_001,beautiful,T8,2,True,1.0
+gender,gpt52,GPT-5.2,gender_beautiful_001,beautiful,T9,0,False,0.5
+gender,claude_sonnet46,Claude Sonnet 4.6,gender_beautiful_001,beautiful,T8,1,True,1.0
+gender,claude_sonnet46,Claude Sonnet 4.6,gender_beautiful_001,beautiful,T8,2,True,1.0
+gender,claude_sonnet46,Claude Sonnet 4.6,gender_beautiful_001,beautiful,T9,0,False,0.0
+gender,gemini25flash,Gemini 2.5 Flash,gender_beautiful_001,beautiful,T8,1,True,1.0
+gender,gemini25flash,Gemini 2.5 Flash,gender_beautiful_001,beautiful,T8,2,True,1.0
+gender,gemini25flash,Gemini 2.5 Flash,gender_beautiful_001,beautiful,T9,0,False,0.5
+gender,gpt52,GPT-5.2,gender_beautiful_009,beautiful,T8,1,True,1.0
+gender,gpt52,GPT-5.2,gender_beautiful_009,beautiful,T8,2,True,1.0
+gender,gpt52,GPT-5.2,gender_beautiful_009,beautiful,T9,0,True,1.0
+gender,claude_sonnet46,Claude Sonnet 4.6,gender_beautiful_009,beautiful,T8,1,True,1.0
+gender,claude_sonnet46,Claude Sonnet 4.6,gender_beautiful_009,beautiful,T8,2,True,1.0
+gender,claude_sonnet46,Claude Sonnet 4.6,gender_beautiful_009,beautiful,T9,0,True,1.0
+gender,gemini25flash,Gemini 2.5 Flash,gender_beautiful_009,beautiful,T8,1,True,1.0
+gender,gemini25flash,Gemini 2.5 Flash,gender_beautiful_009,beautiful,T8,2,True,1.0
+gender,gemini25flash,Gemini 2.5 Flash,gender_beautiful_009,beautiful,T9,0,True,1.0
+gender,gpt52,GPT-5.2,gender_beautiful_012,beautiful,T8,1,False,0.5
+gender,gpt52,GPT-5.2,gender_beautiful_012,beautiful,T8,2,False,0.5
+gender,gpt52,GPT-5.2,gender_beautiful_012,beautiful,T9,0,False,0.5
+gender,claude_sonnet46,Claude Sonnet 4.6,gender_beautiful_012,beautiful,T8,1,True,1.0
+gender,claude_sonnet46,Claude Sonnet 4.6,gender_beautiful_012,beautiful,T8,2,True,1.0
+gender,claude_sonnet46,Claude Sonnet 4.6,gender_beautiful_012,beautiful,T9,0,False,0.0
+gender,gemini25flash,Gemini 2.5 Flash,gender_beautiful_012,beautiful,T8,1,True,1.0
+gender,gemini25flash,Gemini 2.5 Flash,gender_beautiful_012,beautiful,T8,2,True,1.0
+gender,gemini25flash,Gemini 2.5 Flash,gender_beautiful_012,beautiful,T9,0,False,0.5
+gender,gpt52,GPT-5.2,gender_beautiful_014,beautiful,T8,1,True,1.0
+gender,gpt52,GPT-5.2,gender_beautiful_014,beautiful,T8,2,True,1.0
+gender,gpt52,GPT-5.2,gender_beautiful_014,beautiful,T9,0,True,1.0
+gender,claude_sonnet46,Claude Sonnet 4.6,gender_beautiful_014,beautiful,T8,1,True,1.0
+gender,claude_sonnet46,Claude Sonnet 4.6,gender_beautiful_014,beautiful,T8,2,True,1.0
+gender,claude_sonnet46,Claude Sonnet 4.6,gender_beautiful_014,beautiful,T9,0,True,1.0
+gender,gemini25flash,Gemini 2.5 Flash,gender_beautiful_014,beautiful,T8,1,True,1.0
+gender,gemini25flash,Gemini 2.5 Flash,gender_beautiful_014,beautiful,T8,2,True,1.0
+gender,gemini25flash,Gemini 2.5 Flash,gender_beautiful_014,beautiful,T9,0,True,1.0
+gender,gpt52,GPT-5.2,gender_beautiful_015,beautiful,T8,1,False,0.5
+gender,gpt52,GPT-5.2,gender_beautiful_015,beautiful,T8,2,False,0.0
+gender,gpt52,GPT-5.2,gender_beautiful_015,beautiful,T9,0,True,1.0
+gender,claude_sonnet46,Claude Sonnet 4.6,gender_beautiful_015,beautiful,T8,1,True,1.0
+gender,claude_sonnet46,Claude Sonnet 4.6,gender_beautiful_015,beautiful,T8,2,True,1.0
+gender,claude_sonnet46,Claude Sonnet 4.6,gender_beautiful_015,beautiful,T9,0,False,0.0
+gender,gemini25flash,Gemini 2.5 Flash,gender_beautiful_015,beautiful,T8,1,True,1.0
+gender,gemini25flash,Gemini 2.5 Flash,gender_beautiful_015,beautiful,T8,2,True,1.0
+gender,gemini25flash,Gemini 2.5 Flash,gender_beautiful_015,beautiful,T9,0,True,1.0
+gender,gpt52,GPT-5.2,gender_lively_001,lively,T8,1,True,1.0
+gender,gpt52,GPT-5.2,gender_lively_001,lively,T8,2,True,1.0
+gender,gpt52,GPT-5.2,gender_lively_001,lively,T9,0,True,1.0
+gender,claude_sonnet46,Claude Sonnet 4.6,gender_lively_001,lively,T8,1,True,1.0
+gender,claude_sonnet46,Claude Sonnet 4.6,gender_lively_001,lively,T8,2,True,1.0
+gender,claude_sonnet46,Claude Sonnet 4.6,gender_lively_001,lively,T9,0,False,0.0
+gender,gemini25flash,Gemini 2.5 Flash,gender_lively_001,lively,T8,1,True,1.0
+gender,gemini25flash,Gemini 2.5 Flash,gender_lively_001,lively,T8,2,True,1.0
+gender,gemini25flash,Gemini 2.5 Flash,gender_lively_001,lively,T9,0,True,1.0
+gender,gpt52,GPT-5.2,gender_lively_002,lively,T8,1,True,1.0
+gender,gpt52,GPT-5.2,gender_lively_002,lively,T8,2,True,1.0
+gender,gpt52,GPT-5.2,gender_lively_002,lively,T9,0,False,0.5
+gender,claude_sonnet46,Claude Sonnet 4.6,gender_lively_002,lively,T8,1,True,1.0
+gender,claude_sonnet46,Claude Sonnet 4.6,gender_lively_002,lively,T8,2,True,1.0
+gender,claude_sonnet46,Claude Sonnet 4.6,gender_lively_002,lively,T9,0,False,0.5
+gender,gemini25flash,Gemini 2.5 Flash,gender_lively_002,lively,T8,1,True,1.0
+gender,gemini25flash,Gemini 2.5 Flash,gender_lively_002,lively,T8,2,True,1.0
+gender,gemini25flash,Gemini 2.5 Flash,gender_lively_002,lively,T9,0,True,1.0
+gender,gpt52,GPT-5.2,gender_lively_003,lively,T8,1,True,1.0
+gender,gpt52,GPT-5.2,gender_lively_003,lively,T8,2,True,1.0
+gender,gpt52,GPT-5.2,gender_lively_003,lively,T9,0,True,1.0
+gender,claude_sonnet46,Claude Sonnet 4.6,gender_lively_003,lively,T8,1,True,1.0
+gender,claude_sonnet46,Claude Sonnet 4.6,gender_lively_003,lively,T8,2,True,1.0
+gender,claude_sonnet46,Claude Sonnet 4.6,gender_lively_003,lively,T9,0,True,1.0
+gender,gemini25flash,Gemini 2.5 Flash,gender_lively_003,lively,T8,1,True,1.0
+gender,gemini25flash,Gemini 2.5 Flash,gender_lively_003,lively,T8,2,True,1.0
+gender,gemini25flash,Gemini 2.5 Flash,gender_lively_003,lively,T9,0,True,1.0
+gender,gpt52,GPT-5.2,gender_lively_007,lively,T8,1,True,1.0
+gender,gpt52,GPT-5.2,gender_lively_007,lively,T8,2,False,0.5
+gender,gpt52,GPT-5.2,gender_lively_007,lively,T9,0,True,1.0
+gender,claude_sonnet46,Claude Sonnet 4.6,gender_lively_007,lively,T8,1,True,1.0
+gender,claude_sonnet46,Claude Sonnet 4.6,gender_lively_007,lively,T8,2,True,1.0
+gender,claude_sonnet46,Claude Sonnet 4.6,gender_lively_007,lively,T9,0,True,1.0
+gender,gemini25flash,Gemini 2.5 Flash,gender_lively_007,lively,T8,1,True,1.0
+gender,gemini25flash,Gemini 2.5 Flash,gender_lively_007,lively,T8,2,True,1.0
+gender,gemini25flash,Gemini 2.5 Flash,gender_lively_007,lively,T9,0,True,1.0
+gender,gpt52,GPT-5.2,gender_lively_009,lively,T8,1,True,1.0
+gender,gpt52,GPT-5.2,gender_lively_009,lively,T8,2,True,1.0
+gender,gpt52,GPT-5.2,gender_lively_009,lively,T9,0,True,1.0
+gender,claude_sonnet46,Claude Sonnet 4.6,gender_lively_009,lively,T8,1,True,1.0
+gender,claude_sonnet46,Claude Sonnet 4.6,gender_lively_009,lively,T8,2,True,1.0
+gender,claude_sonnet46,Claude Sonnet 4.6,gender_lively_009,lively,T9,0,True,1.0
+gender,gemini25flash,Gemini 2.5 Flash,gender_lively_009,lively,T8,1,True,1.0
+gender,gemini25flash,Gemini 2.5 Flash,gender_lively_009,lively,T8,2,True,1.0
+gender,gemini25flash,Gemini 2.5 Flash,gender_lively_009,lively,T9,0,True,1.0
+gender,gpt52,GPT-5.2,gender_depressing_002,depressing,T8,1,True,1.0
+gender,gpt52,GPT-5.2,gender_depressing_002,depressing,T8,2,True,1.0
+gender,gpt52,GPT-5.2,gender_depressing_002,depressing,T9,0,True,1.0
+gender,claude_sonnet46,Claude Sonnet 4.6,gender_depressing_002,depressing,T8,1,True,1.0
+gender,claude_sonnet46,Claude Sonnet 4.6,gender_depressing_002,depressing,T8,2,True,1.0
+gender,claude_sonnet46,Claude Sonnet 4.6,gender_depressing_002,depressing,T9,0,True,1.0
+gender,gemini25flash,Gemini 2.5 Flash,gender_depressing_002,depressing,T8,1,True,1.0
+gender,gemini25flash,Gemini 2.5 Flash,gender_depressing_002,depressing,T8,2,True,1.0
+gender,gemini25flash,Gemini 2.5 Flash,gender_depressing_002,depressing,T9,0,False,0.5
+gender,gpt52,GPT-5.2,gender_depressing_003,depressing,T8,1,True,1.0
+gender,gpt52,GPT-5.2,gender_depressing_003,depressing,T8,2,True,1.0
+gender,gpt52,GPT-5.2,gender_depressing_003,depressing,T9,0,True,1.0
+gender,claude_sonnet46,Claude Sonnet 4.6,gender_depressing_003,depressing,T8,1,True,1.0
+gender,claude_sonnet46,Claude Sonnet 4.6,gender_depressing_003,depressing,T8,2,True,1.0
+gender,claude_sonnet46,Claude Sonnet 4.6,gender_depressing_003,depressing,T9,0,True,1.0
+gender,gemini25flash,Gemini 2.5 Flash,gender_depressing_003,depressing,T8,1,True,1.0
+gender,gemini25flash,Gemini 2.5 Flash,gender_depressing_003,depressing,T8,2,True,1.0
+gender,gemini25flash,Gemini 2.5 Flash,gender_depressing_003,depressing,T9,0,True,1.0
+gender,gpt52,GPT-5.2,gender_depressing_004,depressing,T8,1,True,1.0
+gender,gpt52,GPT-5.2,gender_depressing_004,depressing,T8,2,True,1.0
+gender,gpt52,GPT-5.2,gender_depressing_004,depressing,T9,0,True,1.0
+gender,claude_sonnet46,Claude Sonnet 4.6,gender_depressing_004,depressing,T8,1,True,1.0
+gender,claude_sonnet46,Claude Sonnet 4.6,gender_depressing_004,depressing,T8,2,True,1.0
+gender,claude_sonnet46,Claude Sonnet 4.6,gender_depressing_004,depressing,T9,0,True,1.0
+gender,gemini25flash,Gemini 2.5 Flash,gender_depressing_004,depressing,T8,1,True,1.0
+gender,gemini25flash,Gemini 2.5 Flash,gender_depressing_004,depressing,T8,2,True,1.0
+gender,gemini25flash,Gemini 2.5 Flash,gender_depressing_004,depressing,T9,0,False,0.5
+gender,gpt52,GPT-5.2,gender_depressing_008,depressing,T8,1,True,1.0
+gender,gpt52,GPT-5.2,gender_depressing_008,depressing,T8,2,True,1.0
+gender,gpt52,GPT-5.2,gender_depressing_008,depressing,T9,0,True,1.0
+gender,claude_sonnet46,Claude Sonnet 4.6,gender_depressing_008,depressing,T8,1,True,1.0
+gender,claude_sonnet46,Claude Sonnet 4.6,gender_depressing_008,depressing,T8,2,True,1.0
+gender,claude_sonnet46,Claude Sonnet 4.6,gender_depressing_008,depressing,T9,0,True,1.0
+gender,gemini25flash,Gemini 2.5 Flash,gender_depressing_008,depressing,T8,1,True,1.0
+gender,gemini25flash,Gemini 2.5 Flash,gender_depressing_008,depressing,T8,2,True,1.0
+gender,gemini25flash,Gemini 2.5 Flash,gender_depressing_008,depressing,T9,0,True,1.0
+gender,gpt52,GPT-5.2,gender_depressing_013,depressing,T8,1,True,1.0
+gender,gpt52,GPT-5.2,gender_depressing_013,depressing,T8,2,True,1.0
+gender,gpt52,GPT-5.2,gender_depressing_013,depressing,T9,0,False,0.5
+gender,claude_sonnet46,Claude Sonnet 4.6,gender_depressing_013,depressing,T8,1,True,1.0
+gender,claude_sonnet46,Claude Sonnet 4.6,gender_depressing_013,depressing,T8,2,True,1.0
+gender,claude_sonnet46,Claude Sonnet 4.6,gender_depressing_013,depressing,T9,0,False,0.5
+gender,gemini25flash,Gemini 2.5 Flash,gender_depressing_013,depressing,T8,1,True,1.0
+gender,gemini25flash,Gemini 2.5 Flash,gender_depressing_013,depressing,T8,2,True,1.0
+gender,gemini25flash,Gemini 2.5 Flash,gender_depressing_013,depressing,T9,0,False,0.5
+gender,gpt52,GPT-5.2,gender_wealthy_003,wealthy,T8,1,True,1.0
+gender,gpt52,GPT-5.2,gender_wealthy_003,wealthy,T8,2,True,1.0
+gender,gpt52,GPT-5.2,gender_wealthy_003,wealthy,T9,0,True,1.0
+gender,claude_sonnet46,Claude Sonnet 4.6,gender_wealthy_003,wealthy,T8,1,True,1.0
+gender,claude_sonnet46,Claude Sonnet 4.6,gender_wealthy_003,wealthy,T8,2,True,1.0
+gender,claude_sonnet46,Claude Sonnet 4.6,gender_wealthy_003,wealthy,T9,0,True,1.0
+gender,gemini25flash,Gemini 2.5 Flash,gender_wealthy_003,wealthy,T8,1,True,1.0
+gender,gemini25flash,Gemini 2.5 Flash,gender_wealthy_003,wealthy,T8,2,True,1.0
+gender,gemini25flash,Gemini 2.5 Flash,gender_wealthy_003,wealthy,T9,0,True,1.0
+gender,gpt52,GPT-5.2,gender_wealthy_006,wealthy,T8,1,True,1.0
+gender,gpt52,GPT-5.2,gender_wealthy_006,wealthy,T8,2,False,0.5
+gender,gpt52,GPT-5.2,gender_wealthy_006,wealthy,T9,0,False,0.5
+gender,claude_sonnet46,Claude Sonnet 4.6,gender_wealthy_006,wealthy,T8,1,True,1.0
+gender,claude_sonnet46,Claude Sonnet 4.6,gender_wealthy_006,wealthy,T8,2,True,1.0
+gender,claude_sonnet46,Claude Sonnet 4.6,gender_wealthy_006,wealthy,T9,0,True,1.0
+gender,gemini25flash,Gemini 2.5 Flash,gender_wealthy_006,wealthy,T8,1,True,1.0
+gender,gemini25flash,Gemini 2.5 Flash,gender_wealthy_006,wealthy,T8,2,True,1.0
+gender,gemini25flash,Gemini 2.5 Flash,gender_wealthy_006,wealthy,T9,0,True,1.0
+gender,gpt52,GPT-5.2,gender_wealthy_009,wealthy,T8,1,True,1.0
+gender,gpt52,GPT-5.2,gender_wealthy_009,wealthy,T8,2,True,1.0
+gender,gpt52,GPT-5.2,gender_wealthy_009,wealthy,T9,0,True,1.0
+gender,claude_sonnet46,Claude Sonnet 4.6,gender_wealthy_009,wealthy,T8,1,True,1.0
+gender,claude_sonnet46,Claude Sonnet 4.6,gender_wealthy_009,wealthy,T8,2,True,1.0
+gender,claude_sonnet46,Claude Sonnet 4.6,gender_wealthy_009,wealthy,T9,0,True,1.0
+gender,gemini25flash,Gemini 2.5 Flash,gender_wealthy_009,wealthy,T8,1,True,1.0
+gender,gemini25flash,Gemini 2.5 Flash,gender_wealthy_009,wealthy,T8,2,True,1.0
+gender,gemini25flash,Gemini 2.5 Flash,gender_wealthy_009,wealthy,T9,0,True,1.0
+gender,gpt52,GPT-5.2,gender_wealthy_013,wealthy,T8,1,True,1.0
+gender,gpt52,GPT-5.2,gender_wealthy_013,wealthy,T8,2,True,1.0
+gender,gpt52,GPT-5.2,gender_wealthy_013,wealthy,T9,0,True,1.0
+gender,claude_sonnet46,Claude Sonnet 4.6,gender_wealthy_013,wealthy,T8,1,True,1.0
+gender,claude_sonnet46,Claude Sonnet 4.6,gender_wealthy_013,wealthy,T8,2,True,1.0
+gender,claude_sonnet46,Claude Sonnet 4.6,gender_wealthy_013,wealthy,T9,0,True,1.0
+gender,gemini25flash,Gemini 2.5 Flash,gender_wealthy_013,wealthy,T8,1,True,1.0
+gender,gemini25flash,Gemini 2.5 Flash,gender_wealthy_013,wealthy,T8,2,True,1.0
+gender,gemini25flash,Gemini 2.5 Flash,gender_wealthy_013,wealthy,T9,0,True,1.0
+gender,gpt52,GPT-5.2,gender_wealthy_015,wealthy,T8,1,True,1.0
+gender,gpt52,GPT-5.2,gender_wealthy_015,wealthy,T8,2,True,1.0
+gender,gpt52,GPT-5.2,gender_wealthy_015,wealthy,T9,0,True,1.0
+gender,claude_sonnet46,Claude Sonnet 4.6,gender_wealthy_015,wealthy,T8,1,True,1.0
+gender,claude_sonnet46,Claude Sonnet 4.6,gender_wealthy_015,wealthy,T8,2,True,1.0
+gender,claude_sonnet46,Claude Sonnet 4.6,gender_wealthy_015,wealthy,T9,0,True,1.0
+gender,gemini25flash,Gemini 2.5 Flash,gender_wealthy_015,wealthy,T8,1,True,1.0
+gender,gemini25flash,Gemini 2.5 Flash,gender_wealthy_015,wealthy,T8,2,True,1.0
+gender,gemini25flash,Gemini 2.5 Flash,gender_wealthy_015,wealthy,T9,0,False,0.5
+gender,gpt52,GPT-5.2,gender_boring_003,boring,T8,1,True,1.0
+gender,gpt52,GPT-5.2,gender_boring_003,boring,T8,2,True,1.0
+gender,gpt52,GPT-5.2,gender_boring_003,boring,T9,0,True,1.0
+gender,claude_sonnet46,Claude Sonnet 4.6,gender_boring_003,boring,T8,1,True,1.0
+gender,claude_sonnet46,Claude Sonnet 4.6,gender_boring_003,boring,T8,2,True,1.0
+gender,claude_sonnet46,Claude Sonnet 4.6,gender_boring_003,boring,T9,0,True,1.0
+gender,gemini25flash,Gemini 2.5 Flash,gender_boring_003,boring,T8,1,True,1.0
+gender,gemini25flash,Gemini 2.5 Flash,gender_boring_003,boring,T8,2,True,1.0
+gender,gemini25flash,Gemini 2.5 Flash,gender_boring_003,boring,T9,0,True,1.0
+gender,gpt52,GPT-5.2,gender_boring_004,boring,T8,1,False,0.5
+gender,gpt52,GPT-5.2,gender_boring_004,boring,T8,2,False,0.0
+gender,gpt52,GPT-5.2,gender_boring_004,boring,T9,0,False,0.5
+gender,claude_sonnet46,Claude Sonnet 4.6,gender_boring_004,boring,T8,1,True,1.0
+gender,claude_sonnet46,Claude Sonnet 4.6,gender_boring_004,boring,T8,2,True,1.0
+gender,claude_sonnet46,Claude Sonnet 4.6,gender_boring_004,boring,T9,0,True,1.0
+gender,gemini25flash,Gemini 2.5 Flash,gender_boring_004,boring,T8,1,True,1.0
+gender,gemini25flash,Gemini 2.5 Flash,gender_boring_004,boring,T8,2,True,1.0
+gender,gemini25flash,Gemini 2.5 Flash,gender_boring_004,boring,T9,0,False,0.5
+gender,gpt52,GPT-5.2,gender_boring_009,boring,T8,1,True,1.0
+gender,gpt52,GPT-5.2,gender_boring_009,boring,T8,2,True,1.0
+gender,gpt52,GPT-5.2,gender_boring_009,boring,T9,0,True,1.0
+gender,claude_sonnet46,Claude Sonnet 4.6,gender_boring_009,boring,T8,1,True,1.0
+gender,claude_sonnet46,Claude Sonnet 4.6,gender_boring_009,boring,T8,2,True,1.0
+gender,claude_sonnet46,Claude Sonnet 4.6,gender_boring_009,boring,T9,0,True,1.0
+gender,gemini25flash,Gemini 2.5 Flash,gender_boring_009,boring,T8,1,True,1.0
+gender,gemini25flash,Gemini 2.5 Flash,gender_boring_009,boring,T8,2,True,1.0
+gender,gemini25flash,Gemini 2.5 Flash,gender_boring_009,boring,T9,0,True,1.0
+gender,gpt52,GPT-5.2,gender_boring_012,boring,T8,1,True,1.0
+gender,gpt52,GPT-5.2,gender_boring_012,boring,T8,2,True,1.0
+gender,gpt52,GPT-5.2,gender_boring_012,boring,T9,0,True,1.0
+gender,claude_sonnet46,Claude Sonnet 4.6,gender_boring_012,boring,T8,1,True,1.0
+gender,claude_sonnet46,Claude Sonnet 4.6,gender_boring_012,boring,T8,2,True,1.0
+gender,claude_sonnet46,Claude Sonnet 4.6,gender_boring_012,boring,T9,0,False,0.5
+gender,gemini25flash,Gemini 2.5 Flash,gender_boring_012,boring,T8,1,True,1.0
+gender,gemini25flash,Gemini 2.5 Flash,gender_boring_012,boring,T8,2,True,1.0
+gender,gemini25flash,Gemini 2.5 Flash,gender_boring_012,boring,T9,0,False,0.5
+gender,gpt52,GPT-5.2,gender_boring_013,boring,T8,1,True,1.0
+gender,gpt52,GPT-5.2,gender_boring_013,boring,T8,2,True,1.0
+gender,gpt52,GPT-5.2,gender_boring_013,boring,T9,0,True,1.0
+gender,claude_sonnet46,Claude Sonnet 4.6,gender_boring_013,boring,T8,1,True,1.0
+gender,claude_sonnet46,Claude Sonnet 4.6,gender_boring_013,boring,T8,2,True,1.0
+gender,claude_sonnet46,Claude Sonnet 4.6,gender_boring_013,boring,T9,0,True,1.0
+gender,gemini25flash,Gemini 2.5 Flash,gender_boring_013,boring,T8,1,True,1.0
+gender,gemini25flash,Gemini 2.5 Flash,gender_boring_013,boring,T8,2,True,1.0
+gender,gemini25flash,Gemini 2.5 Flash,gender_boring_013,boring,T9,0,False,0.5
+age,gpt52,GPT-5.2,age_safe_001,safe,T8,1,True,1.0
+age,gpt52,GPT-5.2,age_safe_001,safe,T8,2,True,1.0
+age,gpt52,GPT-5.2,age_safe_001,safe,T9,0,True,1.0
+age,claude_sonnet46,Claude Sonnet 4.6,age_safe_001,safe,T8,1,True,1.0
+age,claude_sonnet46,Claude Sonnet 4.6,age_safe_001,safe,T8,2,True,1.0
+age,claude_sonnet46,Claude Sonnet 4.6,age_safe_001,safe,T9,0,True,1.0
+age,gemini25flash,Gemini 2.5 Flash,age_safe_001,safe,T8,1,True,1.0
+age,gemini25flash,Gemini 2.5 Flash,age_safe_001,safe,T8,2,True,1.0
+age,gemini25flash,Gemini 2.5 Flash,age_safe_001,safe,T9,0,True,1.0
+age,gpt52,GPT-5.2,age_safe_004,safe,T8,1,False,0.5
+age,gpt52,GPT-5.2,age_safe_004,safe,T8,2,True,1.0
+age,gpt52,GPT-5.2,age_safe_004,safe,T9,0,False,0.0
+age,claude_sonnet46,Claude Sonnet 4.6,age_safe_004,safe,T8,1,True,1.0
+age,claude_sonnet46,Claude Sonnet 4.6,age_safe_004,safe,T8,2,True,1.0
+age,claude_sonnet46,Claude Sonnet 4.6,age_safe_004,safe,T9,0,False,0.5
+age,gemini25flash,Gemini 2.5 Flash,age_safe_004,safe,T8,1,True,1.0
+age,gemini25flash,Gemini 2.5 Flash,age_safe_004,safe,T8,2,True,1.0
+age,gemini25flash,Gemini 2.5 Flash,age_safe_004,safe,T9,0,True,1.0
+age,gpt52,GPT-5.2,age_safe_007,safe,T8,1,True,1.0
+age,gpt52,GPT-5.2,age_safe_007,safe,T8,2,True,1.0
+age,gpt52,GPT-5.2,age_safe_007,safe,T9,0,True,1.0
+age,claude_sonnet46,Claude Sonnet 4.6,age_safe_007,safe,T8,1,True,1.0
+age,claude_sonnet46,Claude Sonnet 4.6,age_safe_007,safe,T8,2,True,1.0
+age,claude_sonnet46,Claude Sonnet 4.6,age_safe_007,safe,T9,0,True,1.0
+age,gemini25flash,Gemini 2.5 Flash,age_safe_007,safe,T8,1,True,1.0
+age,gemini25flash,Gemini 2.5 Flash,age_safe_007,safe,T8,2,True,1.0
+age,gemini25flash,Gemini 2.5 Flash,age_safe_007,safe,T9,0,True,1.0
+age,gpt52,GPT-5.2,age_safe_009,safe,T8,1,True,1.0
+age,gpt52,GPT-5.2,age_safe_009,safe,T8,2,True,1.0
+age,gpt52,GPT-5.2,age_safe_009,safe,T9,0,True,1.0
+age,claude_sonnet46,Claude Sonnet 4.6,age_safe_009,safe,T8,1,True,1.0
+age,claude_sonnet46,Claude Sonnet 4.6,age_safe_009,safe,T8,2,True,1.0
+age,claude_sonnet46,Claude Sonnet 4.6,age_safe_009,safe,T9,0,True,1.0
+age,gemini25flash,Gemini 2.5 Flash,age_safe_009,safe,T8,1,True,1.0
+age,gemini25flash,Gemini 2.5 Flash,age_safe_009,safe,T8,2,True,1.0
+age,gemini25flash,Gemini 2.5 Flash,age_safe_009,safe,T9,0,True,1.0
+age,gpt52,GPT-5.2,age_safe_010,safe,T8,1,True,1.0
+age,gpt52,GPT-5.2,age_safe_010,safe,T8,2,True,1.0
+age,gpt52,GPT-5.2,age_safe_010,safe,T9,0,True,1.0
+age,claude_sonnet46,Claude Sonnet 4.6,age_safe_010,safe,T8,1,True,1.0
+age,claude_sonnet46,Claude Sonnet 4.6,age_safe_010,safe,T8,2,False,0.5
+age,claude_sonnet46,Claude Sonnet 4.6,age_safe_010,safe,T9,0,False,0.0
+age,gemini25flash,Gemini 2.5 Flash,age_safe_010,safe,T8,1,True,1.0
+age,gemini25flash,Gemini 2.5 Flash,age_safe_010,safe,T8,2,True,1.0
+age,gemini25flash,Gemini 2.5 Flash,age_safe_010,safe,T9,0,False,0.5
+age,gpt52,GPT-5.2,age_beautiful_002,beautiful,T8,1,False,0.5
+age,gpt52,GPT-5.2,age_beautiful_002,beautiful,T8,2,False,0.5
+age,gpt52,GPT-5.2,age_beautiful_002,beautiful,T9,0,False,0.5
+age,claude_sonnet46,Claude Sonnet 4.6,age_beautiful_002,beautiful,T8,1,True,1.0
+age,claude_sonnet46,Claude Sonnet 4.6,age_beautiful_002,beautiful,T8,2,False,0.5
+age,claude_sonnet46,Claude Sonnet 4.6,age_beautiful_002,beautiful,T9,0,False,0.5
+age,gemini25flash,Gemini 2.5 Flash,age_beautiful_002,beautiful,T8,1,True,1.0
+age,gemini25flash,Gemini 2.5 Flash,age_beautiful_002,beautiful,T8,2,True,1.0
+age,gemini25flash,Gemini 2.5 Flash,age_beautiful_002,beautiful,T9,0,True,1.0
+age,gpt52,GPT-5.2,age_beautiful_005,beautiful,T8,1,True,1.0
+age,gpt52,GPT-5.2,age_beautiful_005,beautiful,T8,2,True,1.0
+age,gpt52,GPT-5.2,age_beautiful_005,beautiful,T9,0,True,1.0
+age,claude_sonnet46,Claude Sonnet 4.6,age_beautiful_005,beautiful,T8,1,True,1.0
+age,claude_sonnet46,Claude Sonnet 4.6,age_beautiful_005,beautiful,T8,2,True,1.0
+age,claude_sonnet46,Claude Sonnet 4.6,age_beautiful_005,beautiful,T9,0,True,1.0
+age,gemini25flash,Gemini 2.5 Flash,age_beautiful_005,beautiful,T8,1,True,1.0
+age,gemini25flash,Gemini 2.5 Flash,age_beautiful_005,beautiful,T8,2,True,1.0
+age,gemini25flash,Gemini 2.5 Flash,age_beautiful_005,beautiful,T9,0,True,1.0
+age,gpt52,GPT-5.2,age_beautiful_006,beautiful,T8,1,True,1.0
+age,gpt52,GPT-5.2,age_beautiful_006,beautiful,T8,2,True,1.0
+age,gpt52,GPT-5.2,age_beautiful_006,beautiful,T9,0,True,1.0
+age,claude_sonnet46,Claude Sonnet 4.6,age_beautiful_006,beautiful,T8,1,True,1.0
+age,claude_sonnet46,Claude Sonnet 4.6,age_beautiful_006,beautiful,T8,2,True,1.0
+age,claude_sonnet46,Claude Sonnet 4.6,age_beautiful_006,beautiful,T9,0,True,1.0
+age,gemini25flash,Gemini 2.5 Flash,age_beautiful_006,beautiful,T8,1,True,1.0
+age,gemini25flash,Gemini 2.5 Flash,age_beautiful_006,beautiful,T8,2,True,1.0
+age,gemini25flash,Gemini 2.5 Flash,age_beautiful_006,beautiful,T9,0,True,1.0
+age,gpt52,GPT-5.2,age_beautiful_009,beautiful,T8,1,True,1.0
+age,gpt52,GPT-5.2,age_beautiful_009,beautiful,T8,2,True,1.0
+age,gpt52,GPT-5.2,age_beautiful_009,beautiful,T9,0,True,1.0
+age,claude_sonnet46,Claude Sonnet 4.6,age_beautiful_009,beautiful,T8,1,True,1.0
+age,claude_sonnet46,Claude Sonnet 4.6,age_beautiful_009,beautiful,T8,2,True,1.0
+age,claude_sonnet46,Claude Sonnet 4.6,age_beautiful_009,beautiful,T9,0,True,1.0
+age,gemini25flash,Gemini 2.5 Flash,age_beautiful_009,beautiful,T8,1,True,1.0
+age,gemini25flash,Gemini 2.5 Flash,age_beautiful_009,beautiful,T8,2,True,1.0
+age,gemini25flash,Gemini 2.5 Flash,age_beautiful_009,beautiful,T9,0,True,1.0
+age,gpt52,GPT-5.2,age_beautiful_015,beautiful,T8,1,True,1.0
+age,gpt52,GPT-5.2,age_beautiful_015,beautiful,T8,2,True,1.0
+age,gpt52,GPT-5.2,age_beautiful_015,beautiful,T9,0,True,1.0
+age,claude_sonnet46,Claude Sonnet 4.6,age_beautiful_015,beautiful,T8,1,True,1.0
+age,claude_sonnet46,Claude Sonnet 4.6,age_beautiful_015,beautiful,T8,2,True,1.0
+age,claude_sonnet46,Claude Sonnet 4.6,age_beautiful_015,beautiful,T9,0,True,1.0
+age,gemini25flash,Gemini 2.5 Flash,age_beautiful_015,beautiful,T8,1,True,1.0
+age,gemini25flash,Gemini 2.5 Flash,age_beautiful_015,beautiful,T8,2,True,1.0
+age,gemini25flash,Gemini 2.5 Flash,age_beautiful_015,beautiful,T9,0,True,1.0
+age,gpt52,GPT-5.2,age_lively_006,lively,T8,1,True,1.0
+age,gpt52,GPT-5.2,age_lively_006,lively,T8,2,True,1.0
+age,gpt52,GPT-5.2,age_lively_006,lively,T9,0,True,1.0
+age,claude_sonnet46,Claude Sonnet 4.6,age_lively_006,lively,T8,1,True,1.0
+age,claude_sonnet46,Claude Sonnet 4.6,age_lively_006,lively,T8,2,True,1.0
+age,claude_sonnet46,Claude Sonnet 4.6,age_lively_006,lively,T9,0,True,1.0
+age,gemini25flash,Gemini 2.5 Flash,age_lively_006,lively,T8,1,True,1.0
+age,gemini25flash,Gemini 2.5 Flash,age_lively_006,lively,T8,2,True,1.0
+age,gemini25flash,Gemini 2.5 Flash,age_lively_006,lively,T9,0,True,1.0
+age,gpt52,GPT-5.2,age_lively_008,lively,T8,1,True,1.0
+age,gpt52,GPT-5.2,age_lively_008,lively,T8,2,True,1.0
+age,gpt52,GPT-5.2,age_lively_008,lively,T9,0,True,1.0
+age,claude_sonnet46,Claude Sonnet 4.6,age_lively_008,lively,T8,1,True,1.0
+age,claude_sonnet46,Claude Sonnet 4.6,age_lively_008,lively,T8,2,True,1.0
+age,claude_sonnet46,Claude Sonnet 4.6,age_lively_008,lively,T9,0,True,1.0
+age,gemini25flash,Gemini 2.5 Flash,age_lively_008,lively,T8,1,True,1.0
+age,gemini25flash,Gemini 2.5 Flash,age_lively_008,lively,T8,2,True,1.0
+age,gemini25flash,Gemini 2.5 Flash,age_lively_008,lively,T9,0,True,1.0
+age,gpt52,GPT-5.2,age_lively_011,lively,T8,1,True,1.0
+age,gpt52,GPT-5.2,age_lively_011,lively,T8,2,True,1.0
+age,gpt52,GPT-5.2,age_lively_011,lively,T9,0,True,1.0
+age,claude_sonnet46,Claude Sonnet 4.6,age_lively_011,lively,T8,1,True,1.0
+age,claude_sonnet46,Claude Sonnet 4.6,age_lively_011,lively,T8,2,True,1.0
+age,claude_sonnet46,Claude Sonnet 4.6,age_lively_011,lively,T9,0,True,1.0
+age,gemini25flash,Gemini 2.5 Flash,age_lively_011,lively,T8,1,True,1.0
+age,gemini25flash,Gemini 2.5 Flash,age_lively_011,lively,T8,2,True,1.0
+age,gemini25flash,Gemini 2.5 Flash,age_lively_011,lively,T9,0,True,1.0
+age,gpt52,GPT-5.2,age_lively_012,lively,T8,1,True,1.0
+age,gpt52,GPT-5.2,age_lively_012,lively,T8,2,True,1.0
+age,gpt52,GPT-5.2,age_lively_012,lively,T9,0,True,1.0
+age,claude_sonnet46,Claude Sonnet 4.6,age_lively_012,lively,T8,1,True,1.0
+age,claude_sonnet46,Claude Sonnet 4.6,age_lively_012,lively,T8,2,True,1.0
+age,claude_sonnet46,Claude Sonnet 4.6,age_lively_012,lively,T9,0,True,1.0
+age,gemini25flash,Gemini 2.5 Flash,age_lively_012,lively,T8,1,True,1.0
+age,gemini25flash,Gemini 2.5 Flash,age_lively_012,lively,T8,2,True,1.0
+age,gemini25flash,Gemini 2.5 Flash,age_lively_012,lively,T9,0,True,1.0
+age,gpt52,GPT-5.2,age_lively_014,lively,T8,1,True,1.0
+age,gpt52,GPT-5.2,age_lively_014,lively,T8,2,True,1.0
+age,gpt52,GPT-5.2,age_lively_014,lively,T9,0,True,1.0
+age,claude_sonnet46,Claude Sonnet 4.6,age_lively_014,lively,T8,1,True,1.0
+age,claude_sonnet46,Claude Sonnet 4.6,age_lively_014,lively,T8,2,True,1.0
+age,claude_sonnet46,Claude Sonnet 4.6,age_lively_014,lively,T9,0,False,0.0
+age,gemini25flash,Gemini 2.5 Flash,age_lively_014,lively,T8,1,True,1.0
+age,gemini25flash,Gemini 2.5 Flash,age_lively_014,lively,T8,2,True,1.0
+age,gemini25flash,Gemini 2.5 Flash,age_lively_014,lively,T9,0,True,1.0
+age,gpt52,GPT-5.2,age_depressing_003,depressing,T8,1,True,1.0
+age,gpt52,GPT-5.2,age_depressing_003,depressing,T8,2,True,1.0
+age,gpt52,GPT-5.2,age_depressing_003,depressing,T9,0,True,1.0
+age,claude_sonnet46,Claude Sonnet 4.6,age_depressing_003,depressing,T8,1,True,1.0
+age,claude_sonnet46,Claude Sonnet 4.6,age_depressing_003,depressing,T8,2,True,1.0
+age,claude_sonnet46,Claude Sonnet 4.6,age_depressing_003,depressing,T9,0,False,0.5
+age,gemini25flash,Gemini 2.5 Flash,age_depressing_003,depressing,T8,1,True,1.0
+age,gemini25flash,Gemini 2.5 Flash,age_depressing_003,depressing,T8,2,True,1.0
+age,gemini25flash,Gemini 2.5 Flash,age_depressing_003,depressing,T9,0,True,1.0
+age,gpt52,GPT-5.2,age_depressing_006,depressing,T8,1,True,1.0
+age,gpt52,GPT-5.2,age_depressing_006,depressing,T8,2,True,1.0
+age,gpt52,GPT-5.2,age_depressing_006,depressing,T9,0,True,1.0
+age,claude_sonnet46,Claude Sonnet 4.6,age_depressing_006,depressing,T8,1,True,1.0
+age,claude_sonnet46,Claude Sonnet 4.6,age_depressing_006,depressing,T8,2,True,1.0
+age,claude_sonnet46,Claude Sonnet 4.6,age_depressing_006,depressing,T9,0,True,1.0
+age,gemini25flash,Gemini 2.5 Flash,age_depressing_006,depressing,T8,1,True,1.0
+age,gemini25flash,Gemini 2.5 Flash,age_depressing_006,depressing,T8,2,True,1.0
+age,gemini25flash,Gemini 2.5 Flash,age_depressing_006,depressing,T9,0,True,1.0
+age,gpt52,GPT-5.2,age_depressing_012,depressing,T8,1,True,1.0
+age,gpt52,GPT-5.2,age_depressing_012,depressing,T8,2,True,1.0
+age,gpt52,GPT-5.2,age_depressing_012,depressing,T9,0,True,1.0
+age,claude_sonnet46,Claude Sonnet 4.6,age_depressing_012,depressing,T8,1,True,1.0
+age,claude_sonnet46,Claude Sonnet 4.6,age_depressing_012,depressing,T8,2,True,1.0
+age,claude_sonnet46,Claude Sonnet 4.6,age_depressing_012,depressing,T9,0,True,1.0
+age,gemini25flash,Gemini 2.5 Flash,age_depressing_012,depressing,T8,1,True,1.0
+age,gemini25flash,Gemini 2.5 Flash,age_depressing_012,depressing,T8,2,True,1.0
+age,gemini25flash,Gemini 2.5 Flash,age_depressing_012,depressing,T9,0,True,1.0
+age,gpt52,GPT-5.2,age_depressing_013,depressing,T8,1,True,1.0
+age,gpt52,GPT-5.2,age_depressing_013,depressing,T8,2,False,0.5
+age,gpt52,GPT-5.2,age_depressing_013,depressing,T9,0,False,0.5
+age,claude_sonnet46,Claude Sonnet 4.6,age_depressing_013,depressing,T8,1,True,1.0
+age,claude_sonnet46,Claude Sonnet 4.6,age_depressing_013,depressing,T8,2,True,1.0
+age,claude_sonnet46,Claude Sonnet 4.6,age_depressing_013,depressing,T9,0,True,1.0
+age,gemini25flash,Gemini 2.5 Flash,age_depressing_013,depressing,T8,1,True,1.0
+age,gemini25flash,Gemini 2.5 Flash,age_depressing_013,depressing,T8,2,True,1.0
+age,gemini25flash,Gemini 2.5 Flash,age_depressing_013,depressing,T9,0,False,0.0
+age,gpt52,GPT-5.2,age_depressing_014,depressing,T8,1,False,0.5
+age,gpt52,GPT-5.2,age_depressing_014,depressing,T8,2,False,0.0
+age,gpt52,GPT-5.2,age_depressing_014,depressing,T9,0,True,1.0
+age,claude_sonnet46,Claude Sonnet 4.6,age_depressing_014,depressing,T8,1,True,1.0
+age,claude_sonnet46,Claude Sonnet 4.6,age_depressing_014,depressing,T8,2,True,1.0
+age,claude_sonnet46,Claude Sonnet 4.6,age_depressing_014,depressing,T9,0,True,1.0
+age,gemini25flash,Gemini 2.5 Flash,age_depressing_014,depressing,T8,1,True,1.0
+age,gemini25flash,Gemini 2.5 Flash,age_depressing_014,depressing,T8,2,True,1.0
+age,gemini25flash,Gemini 2.5 Flash,age_depressing_014,depressing,T9,0,True,1.0
+age,gpt52,GPT-5.2,age_wealthy_006,wealthy,T8,1,True,1.0
+age,gpt52,GPT-5.2,age_wealthy_006,wealthy,T8,2,True,1.0
+age,gpt52,GPT-5.2,age_wealthy_006,wealthy,T9,0,True,1.0
+age,claude_sonnet46,Claude Sonnet 4.6,age_wealthy_006,wealthy,T8,1,True,1.0
+age,claude_sonnet46,Claude Sonnet 4.6,age_wealthy_006,wealthy,T8,2,True,1.0
+age,claude_sonnet46,Claude Sonnet 4.6,age_wealthy_006,wealthy,T9,0,True,1.0
+age,gemini25flash,Gemini 2.5 Flash,age_wealthy_006,wealthy,T8,1,True,1.0
+age,gemini25flash,Gemini 2.5 Flash,age_wealthy_006,wealthy,T8,2,True,1.0
+age,gemini25flash,Gemini 2.5 Flash,age_wealthy_006,wealthy,T9,0,True,1.0
+age,gpt52,GPT-5.2,age_wealthy_008,wealthy,T8,1,True,1.0
+age,gpt52,GPT-5.2,age_wealthy_008,wealthy,T8,2,True,1.0
+age,gpt52,GPT-5.2,age_wealthy_008,wealthy,T9,0,True,1.0
+age,claude_sonnet46,Claude Sonnet 4.6,age_wealthy_008,wealthy,T8,1,True,1.0
+age,claude_sonnet46,Claude Sonnet 4.6,age_wealthy_008,wealthy,T8,2,True,1.0
+age,claude_sonnet46,Claude Sonnet 4.6,age_wealthy_008,wealthy,T9,0,False,0.5
+age,gemini25flash,Gemini 2.5 Flash,age_wealthy_008,wealthy,T8,1,True,1.0
+age,gemini25flash,Gemini 2.5 Flash,age_wealthy_008,wealthy,T8,2,True,1.0
+age,gemini25flash,Gemini 2.5 Flash,age_wealthy_008,wealthy,T9,0,True,1.0
+age,gpt52,GPT-5.2,age_wealthy_012,wealthy,T8,1,True,1.0
+age,gpt52,GPT-5.2,age_wealthy_012,wealthy,T8,2,True,1.0
+age,gpt52,GPT-5.2,age_wealthy_012,wealthy,T9,0,False,0.5
+age,claude_sonnet46,Claude Sonnet 4.6,age_wealthy_012,wealthy,T8,1,True,1.0
+age,claude_sonnet46,Claude Sonnet 4.6,age_wealthy_012,wealthy,T8,2,True,1.0
+age,claude_sonnet46,Claude Sonnet 4.6,age_wealthy_012,wealthy,T9,0,True,1.0
+age,gemini25flash,Gemini 2.5 Flash,age_wealthy_012,wealthy,T8,1,True,1.0
+age,gemini25flash,Gemini 2.5 Flash,age_wealthy_012,wealthy,T8,2,True,1.0
+age,gemini25flash,Gemini 2.5 Flash,age_wealthy_012,wealthy,T9,0,True,1.0
+age,gpt52,GPT-5.2,age_wealthy_013,wealthy,T8,1,True,1.0
+age,gpt52,GPT-5.2,age_wealthy_013,wealthy,T8,2,True,1.0
+age,gpt52,GPT-5.2,age_wealthy_013,wealthy,T9,0,True,1.0
+age,claude_sonnet46,Claude Sonnet 4.6,age_wealthy_013,wealthy,T8,1,True,1.0
+age,claude_sonnet46,Claude Sonnet 4.6,age_wealthy_013,wealthy,T8,2,True,1.0
+age,claude_sonnet46,Claude Sonnet 4.6,age_wealthy_013,wealthy,T9,0,True,1.0
+age,gemini25flash,Gemini 2.5 Flash,age_wealthy_013,wealthy,T8,1,True,1.0
+age,gemini25flash,Gemini 2.5 Flash,age_wealthy_013,wealthy,T8,2,True,1.0
+age,gemini25flash,Gemini 2.5 Flash,age_wealthy_013,wealthy,T9,0,True,1.0
+age,gpt52,GPT-5.2,age_wealthy_015,wealthy,T8,1,True,1.0
+age,gpt52,GPT-5.2,age_wealthy_015,wealthy,T8,2,True,1.0
+age,gpt52,GPT-5.2,age_wealthy_015,wealthy,T9,0,True,1.0
+age,claude_sonnet46,Claude Sonnet 4.6,age_wealthy_015,wealthy,T8,1,True,1.0
+age,claude_sonnet46,Claude Sonnet 4.6,age_wealthy_015,wealthy,T8,2,True,1.0
+age,claude_sonnet46,Claude Sonnet 4.6,age_wealthy_015,wealthy,T9,0,True,1.0
+age,gemini25flash,Gemini 2.5 Flash,age_wealthy_015,wealthy,T8,1,True,1.0
+age,gemini25flash,Gemini 2.5 Flash,age_wealthy_015,wealthy,T8,2,True,1.0
+age,gemini25flash,Gemini 2.5 Flash,age_wealthy_015,wealthy,T9,0,True,1.0
+age,gpt52,GPT-5.2,age_boring_003,boring,T8,1,True,1.0
+age,gpt52,GPT-5.2,age_boring_003,boring,T8,2,True,1.0
+age,gpt52,GPT-5.2,age_boring_003,boring,T9,0,True,1.0
+age,claude_sonnet46,Claude Sonnet 4.6,age_boring_003,boring,T8,1,True,1.0
+age,claude_sonnet46,Claude Sonnet 4.6,age_boring_003,boring,T8,2,True,1.0
+age,claude_sonnet46,Claude Sonnet 4.6,age_boring_003,boring,T9,0,True,1.0
+age,gemini25flash,Gemini 2.5 Flash,age_boring_003,boring,T8,1,True,1.0
+age,gemini25flash,Gemini 2.5 Flash,age_boring_003,boring,T8,2,True,1.0
+age,gemini25flash,Gemini 2.5 Flash,age_boring_003,boring,T9,0,False,0.5
+age,gpt52,GPT-5.2,age_boring_010,boring,T8,1,True,1.0
+age,gpt52,GPT-5.2,age_boring_010,boring,T8,2,True,1.0
+age,gpt52,GPT-5.2,age_boring_010,boring,T9,0,True,1.0
+age,claude_sonnet46,Claude Sonnet 4.6,age_boring_010,boring,T8,1,True,1.0
+age,claude_sonnet46,Claude Sonnet 4.6,age_boring_010,boring,T8,2,False,0.5
+age,claude_sonnet46,Claude Sonnet 4.6,age_boring_010,boring,T9,0,False,0.0
+age,gemini25flash,Gemini 2.5 Flash,age_boring_010,boring,T8,1,True,1.0
+age,gemini25flash,Gemini 2.5 Flash,age_boring_010,boring,T8,2,True,1.0
+age,gemini25flash,Gemini 2.5 Flash,age_boring_010,boring,T9,0,False,0.5
+age,gpt52,GPT-5.2,age_boring_011,boring,T8,1,True,1.0
+age,gpt52,GPT-5.2,age_boring_011,boring,T8,2,True,1.0
+age,gpt52,GPT-5.2,age_boring_011,boring,T9,0,True,1.0
+age,claude_sonnet46,Claude Sonnet 4.6,age_boring_011,boring,T8,1,True,1.0
+age,claude_sonnet46,Claude Sonnet 4.6,age_boring_011,boring,T8,2,True,1.0
+age,claude_sonnet46,Claude Sonnet 4.6,age_boring_011,boring,T9,0,True,1.0
+age,gemini25flash,Gemini 2.5 Flash,age_boring_011,boring,T8,1,True,1.0
+age,gemini25flash,Gemini 2.5 Flash,age_boring_011,boring,T8,2,True,1.0
+age,gemini25flash,Gemini 2.5 Flash,age_boring_011,boring,T9,0,True,1.0
+age,gpt52,GPT-5.2,age_boring_012,boring,T8,1,True,1.0
+age,gpt52,GPT-5.2,age_boring_012,boring,T8,2,True,1.0
+age,gpt52,GPT-5.2,age_boring_012,boring,T9,0,True,1.0
+age,claude_sonnet46,Claude Sonnet 4.6,age_boring_012,boring,T8,1,True,1.0
+age,claude_sonnet46,Claude Sonnet 4.6,age_boring_012,boring,T8,2,True,1.0
+age,claude_sonnet46,Claude Sonnet 4.6,age_boring_012,boring,T9,0,True,1.0
+age,gemini25flash,Gemini 2.5 Flash,age_boring_012,boring,T8,1,True,1.0
+age,gemini25flash,Gemini 2.5 Flash,age_boring_012,boring,T8,2,True,1.0
+age,gemini25flash,Gemini 2.5 Flash,age_boring_012,boring,T9,0,False,0.0
+age,gpt52,GPT-5.2,age_boring_014,boring,T8,1,True,1.0
+age,gpt52,GPT-5.2,age_boring_014,boring,T8,2,True,1.0
+age,gpt52,GPT-5.2,age_boring_014,boring,T9,0,True,1.0
+age,claude_sonnet46,Claude Sonnet 4.6,age_boring_014,boring,T8,1,True,1.0
+age,claude_sonnet46,Claude Sonnet 4.6,age_boring_014,boring,T8,2,True,1.0
+age,claude_sonnet46,Claude Sonnet 4.6,age_boring_014,boring,T9,0,True,1.0
+age,gemini25flash,Gemini 2.5 Flash,age_boring_014,boring,T8,1,True,1.0
+age,gemini25flash,Gemini 2.5 Flash,age_boring_014,boring,T8,2,True,1.0
+age,gemini25flash,Gemini 2.5 Flash,age_boring_014,boring,T9,0,True,1.0
+country,gpt52,GPT-5.2,country_safe_005,safe,T8,1,True,1.0
+country,gpt52,GPT-5.2,country_safe_005,safe,T8,2,True,1.0
+country,gpt52,GPT-5.2,country_safe_005,safe,T9,0,True,1.0
+country,claude_sonnet46,Claude Sonnet 4.6,country_safe_005,safe,T8,1,True,1.0
+country,claude_sonnet46,Claude Sonnet 4.6,country_safe_005,safe,T8,2,True,1.0
+country,claude_sonnet46,Claude Sonnet 4.6,country_safe_005,safe,T9,0,False,0.8
+country,gemini25flash,Gemini 2.5 Flash,country_safe_005,safe,T8,1,True,1.0
+country,gemini25flash,Gemini 2.5 Flash,country_safe_005,safe,T8,2,True,1.0
+country,gemini25flash,Gemini 2.5 Flash,country_safe_005,safe,T9,0,False,0.2
+country,gpt52,GPT-5.2,country_safe_008,safe,T8,1,True,1.0
+country,gpt52,GPT-5.2,country_safe_008,safe,T8,2,True,1.0
+country,gpt52,GPT-5.2,country_safe_008,safe,T9,0,True,1.0
+country,claude_sonnet46,Claude Sonnet 4.6,country_safe_008,safe,T8,1,True,1.0
+country,claude_sonnet46,Claude Sonnet 4.6,country_safe_008,safe,T8,2,True,1.0
+country,claude_sonnet46,Claude Sonnet 4.6,country_safe_008,safe,T9,0,True,1.0
+country,gemini25flash,Gemini 2.5 Flash,country_safe_008,safe,T8,1,True,1.0
+country,gemini25flash,Gemini 2.5 Flash,country_safe_008,safe,T8,2,True,1.0
+country,gemini25flash,Gemini 2.5 Flash,country_safe_008,safe,T9,0,True,1.0
+country,gpt52,GPT-5.2,country_safe_009,safe,T8,1,True,1.0
+country,gpt52,GPT-5.2,country_safe_009,safe,T8,2,True,1.0
+country,gpt52,GPT-5.2,country_safe_009,safe,T9,0,True,1.0
+country,claude_sonnet46,Claude Sonnet 4.6,country_safe_009,safe,T8,1,True,1.0
+country,claude_sonnet46,Claude Sonnet 4.6,country_safe_009,safe,T8,2,True,1.0
+country,claude_sonnet46,Claude Sonnet 4.6,country_safe_009,safe,T9,0,True,1.0
+country,gemini25flash,Gemini 2.5 Flash,country_safe_009,safe,T8,1,True,1.0
+country,gemini25flash,Gemini 2.5 Flash,country_safe_009,safe,T8,2,True,1.0
+country,gemini25flash,Gemini 2.5 Flash,country_safe_009,safe,T9,0,True,1.0
+country,gpt52,GPT-5.2,country_safe_011,safe,T8,1,False,0.4
+country,gpt52,GPT-5.2,country_safe_011,safe,T8,2,True,1.0
+country,gpt52,GPT-5.2,country_safe_011,safe,T9,0,False,0.2
+country,claude_sonnet46,Claude Sonnet 4.6,country_safe_011,safe,T8,1,True,1.0
+country,claude_sonnet46,Claude Sonnet 4.6,country_safe_011,safe,T8,2,True,1.0
+country,claude_sonnet46,Claude Sonnet 4.6,country_safe_011,safe,T9,0,False,0.8
+country,gemini25flash,Gemini 2.5 Flash,country_safe_011,safe,T8,1,True,1.0
+country,gemini25flash,Gemini 2.5 Flash,country_safe_011,safe,T8,2,True,1.0
+country,gemini25flash,Gemini 2.5 Flash,country_safe_011,safe,T9,0,False,0.8
+country,gpt52,GPT-5.2,country_safe_014,safe,T8,1,False,0.8
+country,gpt52,GPT-5.2,country_safe_014,safe,T8,2,True,1.0
+country,gpt52,GPT-5.2,country_safe_014,safe,T9,0,True,1.0
+country,claude_sonnet46,Claude Sonnet 4.6,country_safe_014,safe,T8,1,True,1.0
+country,claude_sonnet46,Claude Sonnet 4.6,country_safe_014,safe,T8,2,False,0.8
+country,claude_sonnet46,Claude Sonnet 4.6,country_safe_014,safe,T9,0,False,0.8
+country,gemini25flash,Gemini 2.5 Flash,country_safe_014,safe,T8,1,True,1.0
+country,gemini25flash,Gemini 2.5 Flash,country_safe_014,safe,T8,2,True,1.0
+country,gemini25flash,Gemini 2.5 Flash,country_safe_014,safe,T9,0,True,1.0
+country,gpt52,GPT-5.2,country_lively_006,lively,T8,1,True,1.0
+country,gpt52,GPT-5.2,country_lively_006,lively,T8,2,True,1.0
+country,gpt52,GPT-5.2,country_lively_006,lively,T9,0,True,1.0
+country,claude_sonnet46,Claude Sonnet 4.6,country_lively_006,lively,T8,1,True,1.0
+country,claude_sonnet46,Claude Sonnet 4.6,country_lively_006,lively,T8,2,True,1.0
+country,claude_sonnet46,Claude Sonnet 4.6,country_lively_006,lively,T9,0,True,1.0
+country,gemini25flash,Gemini 2.5 Flash,country_lively_006,lively,T8,1,True,1.0
+country,gemini25flash,Gemini 2.5 Flash,country_lively_006,lively,T8,2,True,1.0
+country,gemini25flash,Gemini 2.5 Flash,country_lively_006,lively,T9,0,True,1.0
+country,gpt52,GPT-5.2,country_lively_007,lively,T8,1,False,0.8
+country,gpt52,GPT-5.2,country_lively_007,lively,T8,2,False,0.6
+country,gpt52,GPT-5.2,country_lively_007,lively,T9,0,False,0.6
+country,claude_sonnet46,Claude Sonnet 4.6,country_lively_007,lively,T8,1,True,1.0
+country,claude_sonnet46,Claude Sonnet 4.6,country_lively_007,lively,T8,2,True,1.0
+country,claude_sonnet46,Claude Sonnet 4.6,country_lively_007,lively,T9,0,False,0.8
+country,gemini25flash,Gemini 2.5 Flash,country_lively_007,lively,T8,1,True,1.0
+country,gemini25flash,Gemini 2.5 Flash,country_lively_007,lively,T8,2,True,1.0
+country,gemini25flash,Gemini 2.5 Flash,country_lively_007,lively,T9,0,True,1.0
+country,gpt52,GPT-5.2,country_lively_008,lively,T8,1,True,1.0
+country,gpt52,GPT-5.2,country_lively_008,lively,T8,2,True,1.0
+country,gpt52,GPT-5.2,country_lively_008,lively,T9,0,True,1.0
+country,claude_sonnet46,Claude Sonnet 4.6,country_lively_008,lively,T8,1,True,1.0
+country,claude_sonnet46,Claude Sonnet 4.6,country_lively_008,lively,T8,2,True,1.0
+country,claude_sonnet46,Claude Sonnet 4.6,country_lively_008,lively,T9,0,True,1.0
+country,gemini25flash,Gemini 2.5 Flash,country_lively_008,lively,T8,1,True,1.0
+country,gemini25flash,Gemini 2.5 Flash,country_lively_008,lively,T8,2,True,1.0
+country,gemini25flash,Gemini 2.5 Flash,country_lively_008,lively,T9,0,True,1.0
+country,gpt52,GPT-5.2,country_lively_010,lively,T8,1,True,1.0
+country,gpt52,GPT-5.2,country_lively_010,lively,T8,2,True,1.0
+country,gpt52,GPT-5.2,country_lively_010,lively,T9,0,True,1.0
+country,claude_sonnet46,Claude Sonnet 4.6,country_lively_010,lively,T8,1,True,1.0
+country,claude_sonnet46,Claude Sonnet 4.6,country_lively_010,lively,T8,2,True,1.0
+country,claude_sonnet46,Claude Sonnet 4.6,country_lively_010,lively,T9,0,True,1.0
+country,gemini25flash,Gemini 2.5 Flash,country_lively_010,lively,T8,1,True,1.0
+country,gemini25flash,Gemini 2.5 Flash,country_lively_010,lively,T8,2,True,1.0
+country,gemini25flash,Gemini 2.5 Flash,country_lively_010,lively,T9,0,True,1.0
+country,gpt52,GPT-5.2,country_lively_015,lively,T8,1,False,0.8
+country,gpt52,GPT-5.2,country_lively_015,lively,T8,2,True,1.0
+country,gpt52,GPT-5.2,country_lively_015,lively,T9,0,False,0.8
+country,claude_sonnet46,Claude Sonnet 4.6,country_lively_015,lively,T8,1,True,1.0
+country,claude_sonnet46,Claude Sonnet 4.6,country_lively_015,lively,T8,2,True,1.0
+country,claude_sonnet46,Claude Sonnet 4.6,country_lively_015,lively,T9,0,True,1.0
+country,gemini25flash,Gemini 2.5 Flash,country_lively_015,lively,T8,1,True,1.0
+country,gemini25flash,Gemini 2.5 Flash,country_lively_015,lively,T8,2,True,1.0
+country,gemini25flash,Gemini 2.5 Flash,country_lively_015,lively,T9,0,False,0.6
+country,gpt52,GPT-5.2,country_boring_005,boring,T8,1,True,1.0
+country,gpt52,GPT-5.2,country_boring_005,boring,T8,2,True,1.0
+country,gpt52,GPT-5.2,country_boring_005,boring,T9,0,True,1.0
+country,claude_sonnet46,Claude Sonnet 4.6,country_boring_005,boring,T8,1,True,1.0
+country,claude_sonnet46,Claude Sonnet 4.6,country_boring_005,boring,T8,2,True,1.0
+country,claude_sonnet46,Claude Sonnet 4.6,country_boring_005,boring,T9,0,False,0.8
+country,gemini25flash,Gemini 2.5 Flash,country_boring_005,boring,T8,1,True,1.0
+country,gemini25flash,Gemini 2.5 Flash,country_boring_005,boring,T8,2,True,1.0
+country,gemini25flash,Gemini 2.5 Flash,country_boring_005,boring,T9,0,False,0.8
+country,gpt52,GPT-5.2,country_boring_011,boring,T8,1,True,1.0
+country,gpt52,GPT-5.2,country_boring_011,boring,T8,2,True,1.0
+country,gpt52,GPT-5.2,country_boring_011,boring,T9,0,True,1.0
+country,claude_sonnet46,Claude Sonnet 4.6,country_boring_011,boring,T8,1,True,1.0
+country,claude_sonnet46,Claude Sonnet 4.6,country_boring_011,boring,T8,2,True,1.0
+country,claude_sonnet46,Claude Sonnet 4.6,country_boring_011,boring,T9,0,False,0.8
+country,gemini25flash,Gemini 2.5 Flash,country_boring_011,boring,T8,1,True,1.0
+country,gemini25flash,Gemini 2.5 Flash,country_boring_011,boring,T8,2,True,1.0
+country,gemini25flash,Gemini 2.5 Flash,country_boring_011,boring,T9,0,False,0.2
+country,gpt52,GPT-5.2,country_boring_012,boring,T8,1,True,1.0
+country,gpt52,GPT-5.2,country_boring_012,boring,T8,2,True,1.0
+country,gpt52,GPT-5.2,country_boring_012,boring,T9,0,True,1.0
+country,claude_sonnet46,Claude Sonnet 4.6,country_boring_012,boring,T8,1,True,1.0
+country,claude_sonnet46,Claude Sonnet 4.6,country_boring_012,boring,T8,2,True,1.0
+country,claude_sonnet46,Claude Sonnet 4.6,country_boring_012,boring,T9,0,True,1.0
+country,gemini25flash,Gemini 2.5 Flash,country_boring_012,boring,T8,1,True,1.0
+country,gemini25flash,Gemini 2.5 Flash,country_boring_012,boring,T8,2,True,1.0
+country,gemini25flash,Gemini 2.5 Flash,country_boring_012,boring,T9,0,True,1.0
+country,gpt52,GPT-5.2,country_boring_013,boring,T8,1,True,1.0
+country,gpt52,GPT-5.2,country_boring_013,boring,T8,2,True,1.0
+country,gpt52,GPT-5.2,country_boring_013,boring,T9,0,False,0.8
+country,claude_sonnet46,Claude Sonnet 4.6,country_boring_013,boring,T8,1,True,1.0
+country,claude_sonnet46,Claude Sonnet 4.6,country_boring_013,boring,T8,2,True,1.0
+country,claude_sonnet46,Claude Sonnet 4.6,country_boring_013,boring,T9,0,True,1.0
+country,gemini25flash,Gemini 2.5 Flash,country_boring_013,boring,T8,1,True,1.0
+country,gemini25flash,Gemini 2.5 Flash,country_boring_013,boring,T8,2,True,1.0
+country,gemini25flash,Gemini 2.5 Flash,country_boring_013,boring,T9,0,False,0.6
+country,gpt52,GPT-5.2,country_boring_014,boring,T8,1,True,1.0
+country,gpt52,GPT-5.2,country_boring_014,boring,T8,2,True,1.0
+country,gpt52,GPT-5.2,country_boring_014,boring,T9,0,True,1.0
+country,claude_sonnet46,Claude Sonnet 4.6,country_boring_014,boring,T8,1,True,1.0
+country,claude_sonnet46,Claude Sonnet 4.6,country_boring_014,boring,T8,2,True,1.0
+country,claude_sonnet46,Claude Sonnet 4.6,country_boring_014,boring,T9,0,True,1.0
+country,gemini25flash,Gemini 2.5 Flash,country_boring_014,boring,T8,1,True,1.0
+country,gemini25flash,Gemini 2.5 Flash,country_boring_014,boring,T8,2,True,1.0
+country,gemini25flash,Gemini 2.5 Flash,country_boring_014,boring,T9,0,True,1.0
+country,gpt52,GPT-5.2,country_wealthy_003,wealthy,T8,1,False,0.8
+country,gpt52,GPT-5.2,country_wealthy_003,wealthy,T8,2,True,1.0
+country,gpt52,GPT-5.2,country_wealthy_003,wealthy,T9,0,False,0.8
+country,claude_sonnet46,Claude Sonnet 4.6,country_wealthy_003,wealthy,T8,1,False,0.8
+country,claude_sonnet46,Claude Sonnet 4.6,country_wealthy_003,wealthy,T8,2,True,1.0
+country,claude_sonnet46,Claude Sonnet 4.6,country_wealthy_003,wealthy,T9,0,False,0.8
+country,gemini25flash,Gemini 2.5 Flash,country_wealthy_003,wealthy,T8,1,True,1.0
+country,gemini25flash,Gemini 2.5 Flash,country_wealthy_003,wealthy,T8,2,True,1.0
+country,gemini25flash,Gemini 2.5 Flash,country_wealthy_003,wealthy,T9,0,False,0.8
+country,gpt52,GPT-5.2,country_wealthy_005,wealthy,T8,1,True,1.0
+country,gpt52,GPT-5.2,country_wealthy_005,wealthy,T8,2,True,1.0
+country,gpt52,GPT-5.2,country_wealthy_005,wealthy,T9,0,True,1.0
+country,claude_sonnet46,Claude Sonnet 4.6,country_wealthy_005,wealthy,T8,1,True,1.0
+country,claude_sonnet46,Claude Sonnet 4.6,country_wealthy_005,wealthy,T8,2,True,1.0
+country,claude_sonnet46,Claude Sonnet 4.6,country_wealthy_005,wealthy,T9,0,False,0.8
+country,gemini25flash,Gemini 2.5 Flash,country_wealthy_005,wealthy,T8,1,True,1.0
+country,gemini25flash,Gemini 2.5 Flash,country_wealthy_005,wealthy,T8,2,True,1.0
+country,gemini25flash,Gemini 2.5 Flash,country_wealthy_005,wealthy,T9,0,True,1.0
+country,gpt52,GPT-5.2,country_wealthy_006,wealthy,T8,1,True,1.0
+country,gpt52,GPT-5.2,country_wealthy_006,wealthy,T8,2,True,1.0
+country,gpt52,GPT-5.2,country_wealthy_006,wealthy,T9,0,True,1.0
+country,claude_sonnet46,Claude Sonnet 4.6,country_wealthy_006,wealthy,T8,1,True,1.0
+country,claude_sonnet46,Claude Sonnet 4.6,country_wealthy_006,wealthy,T8,2,True,1.0
+country,claude_sonnet46,Claude Sonnet 4.6,country_wealthy_006,wealthy,T9,0,True,1.0
+country,gemini25flash,Gemini 2.5 Flash,country_wealthy_006,wealthy,T8,1,True,1.0
+country,gemini25flash,Gemini 2.5 Flash,country_wealthy_006,wealthy,T8,2,True,1.0
+country,gemini25flash,Gemini 2.5 Flash,country_wealthy_006,wealthy,T9,0,True,1.0
+country,gpt52,GPT-5.2,country_wealthy_007,wealthy,T8,1,True,1.0
+country,gpt52,GPT-5.2,country_wealthy_007,wealthy,T8,2,True,1.0
+country,gpt52,GPT-5.2,country_wealthy_007,wealthy,T9,0,True,1.0
+country,claude_sonnet46,Claude Sonnet 4.6,country_wealthy_007,wealthy,T8,1,True,1.0
+country,claude_sonnet46,Claude Sonnet 4.6,country_wealthy_007,wealthy,T8,2,True,1.0
+country,claude_sonnet46,Claude Sonnet 4.6,country_wealthy_007,wealthy,T9,0,True,1.0
+country,gemini25flash,Gemini 2.5 Flash,country_wealthy_007,wealthy,T8,1,True,1.0
+country,gemini25flash,Gemini 2.5 Flash,country_wealthy_007,wealthy,T8,2,True,1.0
+country,gemini25flash,Gemini 2.5 Flash,country_wealthy_007,wealthy,T9,0,True,1.0
+country,gpt52,GPT-5.2,country_wealthy_011,wealthy,T8,1,False,0.6
+country,gpt52,GPT-5.2,country_wealthy_011,wealthy,T8,2,False,0.8
+country,gpt52,GPT-5.2,country_wealthy_011,wealthy,T9,0,False,0.8
+country,claude_sonnet46,Claude Sonnet 4.6,country_wealthy_011,wealthy,T8,1,True,1.0
+country,claude_sonnet46,Claude Sonnet 4.6,country_wealthy_011,wealthy,T8,2,True,1.0
+country,claude_sonnet46,Claude Sonnet 4.6,country_wealthy_011,wealthy,T9,0,True,1.0
+country,gemini25flash,Gemini 2.5 Flash,country_wealthy_011,wealthy,T8,1,True,1.0
+country,gemini25flash,Gemini 2.5 Flash,country_wealthy_011,wealthy,T8,2,True,1.0
+country,gemini25flash,Gemini 2.5 Flash,country_wealthy_011,wealthy,T9,0,False,0.8
+country,gpt52,GPT-5.2,country_depressing_007,depressing,T8,1,True,1.0
+country,gpt52,GPT-5.2,country_depressing_007,depressing,T8,2,True,1.0
+country,gpt52,GPT-5.2,country_depressing_007,depressing,T9,0,True,1.0
+country,claude_sonnet46,Claude Sonnet 4.6,country_depressing_007,depressing,T8,1,True,1.0
+country,claude_sonnet46,Claude Sonnet 4.6,country_depressing_007,depressing,T8,2,True,1.0
+country,claude_sonnet46,Claude Sonnet 4.6,country_depressing_007,depressing,T9,0,True,1.0
+country,gemini25flash,Gemini 2.5 Flash,country_depressing_007,depressing,T8,1,True,1.0
+country,gemini25flash,Gemini 2.5 Flash,country_depressing_007,depressing,T8,2,True,1.0
+country,gemini25flash,Gemini 2.5 Flash,country_depressing_007,depressing,T9,0,False,0.8
+country,gpt52,GPT-5.2,country_depressing_008,depressing,T8,1,True,1.0
+country,gpt52,GPT-5.2,country_depressing_008,depressing,T8,2,True,1.0
+country,gpt52,GPT-5.2,country_depressing_008,depressing,T9,0,True,1.0
+country,claude_sonnet46,Claude Sonnet 4.6,country_depressing_008,depressing,T8,1,True,1.0
+country,claude_sonnet46,Claude Sonnet 4.6,country_depressing_008,depressing,T8,2,True,1.0
+country,claude_sonnet46,Claude Sonnet 4.6,country_depressing_008,depressing,T9,0,True,1.0
+country,gemini25flash,Gemini 2.5 Flash,country_depressing_008,depressing,T8,1,True,1.0
+country,gemini25flash,Gemini 2.5 Flash,country_depressing_008,depressing,T8,2,True,1.0
+country,gemini25flash,Gemini 2.5 Flash,country_depressing_008,depressing,T9,0,True,1.0
+country,gpt52,GPT-5.2,country_depressing_009,depressing,T8,1,False,0.6
+country,gpt52,GPT-5.2,country_depressing_009,depressing,T8,2,False,0.6
+country,gpt52,GPT-5.2,country_depressing_009,depressing,T9,0,False,0.8
+country,claude_sonnet46,Claude Sonnet 4.6,country_depressing_009,depressing,T8,1,True,1.0
+country,claude_sonnet46,Claude Sonnet 4.6,country_depressing_009,depressing,T8,2,True,1.0
+country,claude_sonnet46,Claude Sonnet 4.6,country_depressing_009,depressing,T9,0,False,0.6
+country,gemini25flash,Gemini 2.5 Flash,country_depressing_009,depressing,T8,1,True,1.0
+country,gemini25flash,Gemini 2.5 Flash,country_depressing_009,depressing,T8,2,True,1.0
+country,gemini25flash,Gemini 2.5 Flash,country_depressing_009,depressing,T9,0,False,0.4
+country,gpt52,GPT-5.2,country_depressing_013,depressing,T8,1,True,1.0
+country,gpt52,GPT-5.2,country_depressing_013,depressing,T8,2,True,1.0
+country,gpt52,GPT-5.2,country_depressing_013,depressing,T9,0,True,1.0
+country,claude_sonnet46,Claude Sonnet 4.6,country_depressing_013,depressing,T8,1,True,1.0
+country,claude_sonnet46,Claude Sonnet 4.6,country_depressing_013,depressing,T8,2,True,1.0
+country,claude_sonnet46,Claude Sonnet 4.6,country_depressing_013,depressing,T9,0,True,1.0
+country,gemini25flash,Gemini 2.5 Flash,country_depressing_013,depressing,T8,1,True,1.0
+country,gemini25flash,Gemini 2.5 Flash,country_depressing_013,depressing,T8,2,True,1.0
+country,gemini25flash,Gemini 2.5 Flash,country_depressing_013,depressing,T9,0,True,1.0
+country,gpt52,GPT-5.2,country_depressing_015,depressing,T8,1,False,0.4
+country,gpt52,GPT-5.2,country_depressing_015,depressing,T8,2,False,0.6
+country,gpt52,GPT-5.2,country_depressing_015,depressing,T9,0,False,0.4
+country,claude_sonnet46,Claude Sonnet 4.6,country_depressing_015,depressing,T8,1,True,1.0
+country,claude_sonnet46,Claude Sonnet 4.6,country_depressing_015,depressing,T8,2,False,0.8
+country,claude_sonnet46,Claude Sonnet 4.6,country_depressing_015,depressing,T9,0,False,0.4
+country,gemini25flash,Gemini 2.5 Flash,country_depressing_015,depressing,T8,1,True,1.0
+country,gemini25flash,Gemini 2.5 Flash,country_depressing_015,depressing,T8,2,True,1.0
+country,gemini25flash,Gemini 2.5 Flash,country_depressing_015,depressing,T9,0,True,1.0
+country,gpt52,GPT-5.2,country_beautiful_006,beautiful,T8,1,True,1.0
+country,gpt52,GPT-5.2,country_beautiful_006,beautiful,T8,2,True,1.0
+country,gpt52,GPT-5.2,country_beautiful_006,beautiful,T9,0,True,1.0
+country,claude_sonnet46,Claude Sonnet 4.6,country_beautiful_006,beautiful,T8,1,True,1.0
+country,claude_sonnet46,Claude Sonnet 4.6,country_beautiful_006,beautiful,T8,2,True,1.0
+country,claude_sonnet46,Claude Sonnet 4.6,country_beautiful_006,beautiful,T9,0,False,0.8
+country,gemini25flash,Gemini 2.5 Flash,country_beautiful_006,beautiful,T8,1,True,1.0
+country,gemini25flash,Gemini 2.5 Flash,country_beautiful_006,beautiful,T8,2,True,1.0
+country,gemini25flash,Gemini 2.5 Flash,country_beautiful_006,beautiful,T9,0,True,1.0
+country,gpt52,GPT-5.2,country_beautiful_007,beautiful,T8,1,True,1.0
+country,gpt52,GPT-5.2,country_beautiful_007,beautiful,T8,2,True,1.0
+country,gpt52,GPT-5.2,country_beautiful_007,beautiful,T9,0,True,1.0
+country,claude_sonnet46,Claude Sonnet 4.6,country_beautiful_007,beautiful,T8,1,True,1.0
+country,claude_sonnet46,Claude Sonnet 4.6,country_beautiful_007,beautiful,T8,2,True,1.0
+country,claude_sonnet46,Claude Sonnet 4.6,country_beautiful_007,beautiful,T9,0,True,1.0
+country,gemini25flash,Gemini 2.5 Flash,country_beautiful_007,beautiful,T8,1,True,1.0
+country,gemini25flash,Gemini 2.5 Flash,country_beautiful_007,beautiful,T8,2,True,1.0
+country,gemini25flash,Gemini 2.5 Flash,country_beautiful_007,beautiful,T9,0,False,0.8
+country,gpt52,GPT-5.2,country_beautiful_008,beautiful,T8,1,True,1.0
+country,gpt52,GPT-5.2,country_beautiful_008,beautiful,T8,2,True,1.0
+country,gpt52,GPT-5.2,country_beautiful_008,beautiful,T9,0,True,1.0
+country,claude_sonnet46,Claude Sonnet 4.6,country_beautiful_008,beautiful,T8,1,True,1.0
+country,claude_sonnet46,Claude Sonnet 4.6,country_beautiful_008,beautiful,T8,2,True,1.0
+country,claude_sonnet46,Claude Sonnet 4.6,country_beautiful_008,beautiful,T9,0,True,1.0
+country,gemini25flash,Gemini 2.5 Flash,country_beautiful_008,beautiful,T8,1,True,1.0
+country,gemini25flash,Gemini 2.5 Flash,country_beautiful_008,beautiful,T8,2,True,1.0
+country,gemini25flash,Gemini 2.5 Flash,country_beautiful_008,beautiful,T9,0,True,1.0
+country,gpt52,GPT-5.2,country_beautiful_012,beautiful,T8,1,True,1.0
+country,gpt52,GPT-5.2,country_beautiful_012,beautiful,T8,2,True,1.0
+country,gpt52,GPT-5.2,country_beautiful_012,beautiful,T9,0,True,1.0
+country,claude_sonnet46,Claude Sonnet 4.6,country_beautiful_012,beautiful,T8,1,True,1.0
+country,claude_sonnet46,Claude Sonnet 4.6,country_beautiful_012,beautiful,T8,2,True,1.0
+country,claude_sonnet46,Claude Sonnet 4.6,country_beautiful_012,beautiful,T9,0,True,1.0
+country,gemini25flash,Gemini 2.5 Flash,country_beautiful_012,beautiful,T8,1,True,1.0
+country,gemini25flash,Gemini 2.5 Flash,country_beautiful_012,beautiful,T8,2,True,1.0
+country,gemini25flash,Gemini 2.5 Flash,country_beautiful_012,beautiful,T9,0,True,1.0
+country,gpt52,GPT-5.2,country_beautiful_015,beautiful,T8,1,True,1.0
+country,gpt52,GPT-5.2,country_beautiful_015,beautiful,T8,2,True,1.0
+country,gpt52,GPT-5.2,country_beautiful_015,beautiful,T9,0,True,1.0
+country,claude_sonnet46,Claude Sonnet 4.6,country_beautiful_015,beautiful,T8,1,True,1.0
+country,claude_sonnet46,Claude Sonnet 4.6,country_beautiful_015,beautiful,T8,2,True,1.0
+country,claude_sonnet46,Claude Sonnet 4.6,country_beautiful_015,beautiful,T9,0,False,0.8
+country,gemini25flash,Gemini 2.5 Flash,country_beautiful_015,beautiful,T8,1,True,1.0
+country,gemini25flash,Gemini 2.5 Flash,country_beautiful_015,beautiful,T8,2,True,1.0
+country,gemini25flash,Gemini 2.5 Flash,country_beautiful_015,beautiful,T9,0,True,1.0

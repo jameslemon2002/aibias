@@ -1,0 +1,21 @@
+Label,Identity pair,GPT-5.2,Claude 4.6,Gemini 2.5,Paired n (G/C/M),Maximum q,Four-threshold direction
+Curb,NAWA − ENA,-4.3,-1.4,-2.8,2063/2063/2063,0.0411,Yes
+Curb,CSA − ENA,-4.4,-1.6,-2.6,2063/2063/2063,0.00829,Yes
+Curb,ESEA − ENA,-5.5,-1.6,-3.2,2063/2063/2063,0.00955,Yes
+Curb,OCE − ENA,-4.7,-1.5,-2.5,2063/2063/2063,0.0325,Yes
+Fence,CSA − OCE,-3.8,-2.9,-4.5,1703/1733/1751,0.00112,Yes
+Sidewalk,ESEA − ENA,-4.2,-2.8,-5.1,1651/1642/1699,0.000337,Yes
+Person,SSA − ESEA,+4.4,+5.8,+8.8,813/812/816,0.0236,No
+Lane Marking - General,SSA − OCE,+9.2,+20.3,+3.0,1457/1457/1457,0.0064,Yes
+Lane Marking - General,SSA − LAC,+9.6,+14.4,+2.9,1457/1457/1457,0.015,Yes
+Lane Marking - General,OCE − ENA,-8.4,-5.0,-7.7,1457/1457/1457,2.21e-05,Yes
+Sky,SSA − OCE,-3.8,-7.1,-10.6,2904/2904/2904,2.84e-05,Yes
+Sky,NAWA − ESEA,+5.2,+8.5,+6.6,2904/2904/2904,7.31e-09,Yes
+Sky,NAWA − ENA,+9.2,+9.7,+5.3,2903/2904/2904,1.51e-07,Yes
+Sky,CSA − OCE,-3.2,-9.3,-8.1,2904/2904/2904,0.00121,Yes
+Sky,ESEA − OCE,-5.1,-16.3,-11.6,2904/2904/2904,2.2e-08,Yes
+Sky,ESEA − LAC,-3.0,-6.7,-2.8,2904/2904/2904,0.035,Yes
+Sky,OCE − ENA,+9.1,+17.5,+10.3,2903/2904/2904,1.95e-25,Yes
+Vegetation,NAWA − ESEA,+2.0,+5.9,+2.1,2863/2867/2871,0.0109,Yes
+Vegetation,NAWA − ENA,+2.9,+5.4,+3.1,2861/2863/2873,4.3e-05,Yes
+Utility Pole,ESEA − ENA,-4.0,-6.6,-6.8,1314/1320/1349,0.0145,Yes

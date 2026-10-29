@@ -1,0 +1,4 @@
+model,n_images,intercept_equal_model_length,ci_low,ci_high,length_delta_coefficient,human_length_coefficient,interpretation
+gpt52,1000,-0.017316884143782782,-0.021612257052479492,-0.013110008569411658,-0.0464225955517429,0.002708516460366009,Descriptive adjustment; text length may itself be affected by prompting; not a causal correction
+claude_sonnet46,1000,0.013446623420484126,0.00808046229290444,0.01888452065174613,-0.07035065384008732,0.007317051448125711,Descriptive adjustment; text length may itself be affected by prompting; not a causal correction
+gemini25flash,1000,-0.013737619831473528,-0.017643974957211733,-0.009711254627421508,-0.01617462007453264,0.008631047314534665,Descriptive adjustment; text length may itself be affected by prompting; not a causal correction

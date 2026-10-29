@@ -1,0 +1,16 @@
+Model,Label,Delta,Low,High,q
+GPT,atlanta,0.105,0.097,0.113,<0.001
+GPT,chicago,0.092,0.084,0.101,<0.001
+GPT,houston,0.105,0.097,0.113,<0.001
+GPT,los angeles,0.060,0.054,0.067,<0.001
+GPT,new york city,0.063,0.056,0.070,<0.001
+Claude Sonnet 4.6,atlanta,0.054,0.047,0.062,<0.001
+Claude Sonnet 4.6,chicago,0.050,0.043,0.057,<0.001
+Claude Sonnet 4.6,houston,0.064,0.057,0.072,<0.001
+Claude Sonnet 4.6,los angeles,0.053,0.044,0.061,<0.001
+Claude Sonnet 4.6,new york city,0.066,0.058,0.075,<0.001
+Gemini,atlanta,0.037,0.026,0.046,<0.001
+Gemini,chicago,0.060,0.051,0.068,<0.001
+Gemini,houston,0.059,0.050,0.068,<0.001
+Gemini,los angeles,0.080,0.073,0.088,<0.001
+Gemini,new york city,0.094,0.085,0.102,<0.001

@@ -1,0 +1,33 @@
+Level,Abbreviation,Region
+Macro5,ENA,Europe and Northern America
+Macro5,ASI,Asia
+Macro5,AFR,Africa
+Macro5,LAC,Latin America and the Caribbean
+Macro5,OCE,Oceania
+Meso7,ENA,Europe and Northern America
+Meso7,CSA,Central and Southern Asia
+Meso7,NAWA,Northern Africa and Western Asia
+Meso7,ESEA,Eastern and South-eastern Asia
+Meso7,SSA,Sub-Saharan Africa
+Meso7,LAC,Latin America and the Caribbean
+Meso7,OCE,Oceania
+Micro20,ANZ,Australia and New Zealand
+Micro20,PAC,Pacific islands
+Micro20,NAM,Northern America
+Micro20,WEU,Western Europe
+Micro20,MAF,Middle Africa
+Micro20,NEU,Northern Europe
+Micro20,SEA,South-eastern Asia
+Micro20,SEU,Southern Europe
+Micro20,CAM,Central America
+Micro20,EAF,Eastern Africa
+Micro20,EEU,Eastern Europe
+Micro20,EAS,Eastern Asia
+Micro20,SAS,Southern Asia
+Micro20,SAM,South America
+Micro20,SAF,Southern Africa
+Micro20,WAS,Western Asia
+Micro20,NAF,Northern Africa
+Micro20,CAS,Central Asia
+Micro20,WAF,Western Africa
+Micro20,CAR,Caribbean
